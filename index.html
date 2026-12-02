@@ -1,27 +1,97 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dead Fuse by Loboo — an Android survival game. Game information, support and privacy.">
-  <title>Dead Fuse · Loboo</title>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+<title>Loboo Games</title>
+<meta name="description" content="Loboo Games is Jakub Dziadek, a solo developer from Poland.">
+<link rel="canonical" href="https://jdziadek.github.io/">
+<link rel="alternate" hreflang="en" href="https://jdziadek.github.io/">
+<link rel="alternate" hreflang="pl" href="https://jdziadek.github.io/pl/">
+<link rel="alternate" hreflang="x-default" href="https://jdziadek.github.io/">
+<meta name="theme-color" content="#0E0C0A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Loboo Games">
+<meta property="og:title" content="Loboo Games">
+<meta property="og:description" content="Loboo Games is Jakub Dziadek, a solo developer from Poland.">
+<meta property="og:url" content="https://jdziadek.github.io/">
+<meta property="og:image" content="https://jdziadek.github.io/assets/og/loboo-games.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/oswald-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=d627b18cdf">
+<link rel="stylesheet" href="/assets/css/home.css?v=3db63d9979">
+<script src="/assets/js/device.js?v=34d063add7"></script>
+<script type="module" src="/assets/js/site.js?v=34d063add7"></script>
+<script type="module" src="/assets/js/home.js?v=34d063add7"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Loboo Games","url":"https://jdziadek.github.io/","email":"loboogamesstudio@gmail.com","logo":"https://jdziadek.github.io/favicon.png","founder":{"@type":"Person","name":"Jakub Dziadek"},"sameAs":["https://www.youtube.com/@LobooGames","https://www.instagram.com/loboogamesstudio/","https://www.tiktok.com/@loboogamesstudio"]}</script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header"><a class="wordmark" href="/" aria-label="Loboo — Home">LOBOO</a><nav aria-label="Navigation"><a href="/privacy-policy.html">Privacy</a><a href="/account-deletion.html">Delete account</a><a href="#contact">Contact</a></nav></header>
-  <main id="main">
-    <section class="hero" aria-labelledby="title">
-      <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Android · In development</p>
-      <h1 id="title">DEAD<br><span>FUSE</span><span class="fuse-mark" aria-hidden="true">✳</span></h1>
-      <p class="lead">Battle Royale with bots.<br>A wave arena. Another fight for survival.</p>
-      <p class="release-note">Dead Fuse is not yet released. Availability updates will be posted here.</p>
-      <a class="button" href="/privacy-policy.html">Privacy policy <span aria-hidden="true">↗</span></a>
-    </section>
-    <section class="modes" aria-labelledby="modes-title"><div><p class="eyebrow">Planned launch rules</p><h2 id="modes-title">Choose your challenge.</h2></div><div class="mode"><span class="number">01</span><h3>Battle Royale</h3><p>Compete against bots. Battle Royale and Arenas share three free matches each day. After that, each completed rewarded ad unlocks one additional match.</p></div><div class="mode"><span class="number">02</span><h3>Wave arena</h3><p>Face wave after wave of enemies. Arenas use the same daily free-match allowance and rewarded-ad entries as Battle Royale against bots.</p></div></section>
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Publisher</p><h2 id="contact-title">Jakub Dziadek</h2><p>Questions about the game, support and privacy.</p></div><a class="contact-link" href="mailto:loboogamesstudio@gmail.com">loboogamesstudio@gmail.com <span aria-hidden="true">↗</span></a></section>
-  </main>
-  <footer><span>Dead Fuse · Loboo</span><a href="/privacy-policy.html">Privacy policy</a></footer>
+<body data-theme="studio" class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="vh" aria-hidden="true" focusable="false">
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM16 9a4.5 4.5 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h10v11H9zM5 15V4h10"/></symbol>
+<symbol id="i-bomb" viewBox="0 0 24 24"><circle cx="11" cy="15" r="6.5"/><path d="M9.2 8.7V6.6h3.6v2.1"/><path d="M11 6.6c0-2.4 1.6-3.6 3.6-3"/><path d="M17.6 2.2v1.2M19.6 4.3h-1.2M17.6 6.4v-1.2"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v3.5H8"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM12 7.5V12l3 2"/></symbol>
+</svg>
+<header class="topbar"><div class="wrap topbar__in"><a class="brand" href="/"><img src="/assets/img/wolf-head-96.webp" width="96" height="96" alt=""><span>Loboo Games</span></a><nav class="lang" aria-label="Language"><a href="/" aria-current="page" lang="en" hreflang="en">EN</a><a href="/pl/" lang="pl" hreflang="pl">PL</a></nav></div></header>
+
+<main id="main">
+  <section class="home-hero" aria-labelledby="studio-name">
+    <h1 id="studio-name" class="vh">Loboo Games</h1>
+    <div class="home-hero__logo"><button class="home-hero__play" type="button" data-intro="/assets/video/loboo-intro.mp4" aria-label="Play the studio intro"><picture class="logo-dim"><source type="image/avif" srcset="/assets/img/loboo-logo-460.avif 460w, /assets/img/loboo-logo-640.avif 640w, /assets/img/loboo-logo-920.avif 920w" sizes="min(45vh, 548px, 92vw)"><img src="/assets/img/loboo-logo-920.webp" srcset="/assets/img/loboo-logo-460.webp 460w, /assets/img/loboo-logo-920.webp 920w" sizes="min(45vh, 548px, 92vw)" width="920" height="941" alt="" class="home-hero__img"></picture><picture class="logo-lit"><source type="image/avif" srcset="/assets/img/loboo-logo-460.avif 460w, /assets/img/loboo-logo-640.avif 640w, /assets/img/loboo-logo-920.avif 920w" sizes="min(45vh, 548px, 92vw)"><img src="/assets/img/loboo-logo-920.webp" srcset="/assets/img/loboo-logo-460.webp 460w, /assets/img/loboo-logo-920.webp 920w" sizes="min(45vh, 548px, 92vw)" width="920" height="941" alt="" class="home-hero__img"></picture></button>
+<div class="home-hero__intro media" hidden><video playsinline preload="none" width="1280" height="720"></video><button class="intro-close" type="button" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div></div>
+  </section>
+  <section class="catalog" data-catalog aria-labelledby="catalog-title">
+    <h2 id="catalog-title" class="vh">Games</h2>
+<article class="band band--game band--lead" data-theme="dead-fuse" data-band="dead-fuse" aria-labelledby="band-dead-fuse">
+  <picture class="band__art">
+  <source type="image/avif" media="(max-width: 599px)" srcset="/assets/img/key-art-portrait-900.avif">
+  <source type="image/webp" media="(max-width: 599px)" srcset="/assets/img/key-art-portrait-900.webp">
+  <source type="image/avif" srcset="/assets/img/key-art-900.avif 900w, /assets/img/key-art-1600.avif 1600w, /assets/img/key-art-2400.avif 2400w" sizes="100vw">
+  <img src="/assets/img/key-art-1600.webp" srcset="/assets/img/key-art-900.webp 900w, /assets/img/key-art-1600.webp 1600w, /assets/img/key-art-2400.webp 2400w" sizes="100vw" width="1600" height="517" alt="The game's four bosses in a rainy military base yard at dusk." fetchpriority="high">
+</picture>
+  <div class="wrap band__in">
+    <div class="band__main">
+      <h3 id="band-dead-fuse" class="band__logo"><a href="/dead-fuse/" data-band-link aria-controls="band-dead-fuse-more"><span class="vh">Dead Fuse</span><img src="/assets/img/dead-fuse-logo-512.webp" srcset="/assets/img/dead-fuse-logo-512.webp 512w, /assets/img/dead-fuse-logo-640.webp 640w, /assets/img/dead-fuse-logo-1024.webp 1024w" sizes="(min-width: 1024px) 440px, 280px" width="512" height="177" alt="" class="vt-logo" loading="lazy" decoding="async"></a></h3>
+      <div class="band__more" id="band-dead-fuse-more">
+        <p class="band__line t-body">Tactical bombs, zombies and bosses. Battle Royale with bots and 2-player Arena.</p>
+        <div class="band__cta"><a class="btn btn--primary" href="/dead-fuse/"><span class="btn__label">See the game</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></a><span class="band__stores"><a href="https://play.google.com/store/apps/details?id=com.loboo.fusedead&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral" rel="noopener" class="band__store">Google Play</a><a href="https://apps.apple.com/app/id6834590273" rel="noopener" class="band__store">App Store</a></span></div>
+      </div>
+    </div>
+    <ul class="band__tags"><li class="tag tag--ready"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Out now</li><li class="tag tag--quiet">Android</li><li class="tag tag--quiet">iOS</li><li class="tag tag--wait">Coming to Steam</li></ul>
+    <div class="media band__clip" aria-hidden="true"><video muted playsinline preload="none" width="960" height="540" poster="/assets/img/band-dead-fuse-poster.webp" data-src="/assets/video/band-dead-fuse.mp4" data-last="/assets/img/band-dead-fuse-last.webp"></video></div>
+  </div>
+</article>
+<article class="band band--dw" data-theme="deadworld" data-band-dw="deadworld" data-module="contour" aria-labelledby="band-deadworld">
+  <canvas class="band__map" aria-label="DeadWorld" role="img"></canvas>
+  <div class="wrap band__in">
+    <h3 id="band-deadworld" class="band__name">DeadWorld</h3>
+    <ul class="band__tags"><li class="tag tag--quiet">Working title</li><li class="tag tag--wait">In development</li></ul>
+  </div>
+</article>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot__grid">
+    <div class="foot__about"><span class="dogtag">Jakub Dziadek</span><p>Loboo Games is Jakub Dziadek, a solo developer from Poland.</p></div>
+    <ul class="foot__links" aria-label="Contact and channels"><li><a href="mailto:loboogamesstudio@gmail.com">loboogamesstudio@gmail.com</a></li><li><a href="https://www.youtube.com/@LobooGames" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/loboogamesstudio/" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@loboogamesstudio" rel="noopener">TikTok</a></li></ul>
+  </div>
+  <div class="foot__meta"><a href="/privacy-policy.html">Privacy policy</a><a href="/account-deletion.html">Delete account data</a><p class="lang"><a href="/" aria-current="page" lang="en" hreflang="en">EN</a><a href="/pl/" lang="pl" hreflang="pl">PL</a></p><span class="foot__copy">© 2026 Loboo Games</span></div>
+</div></footer>
+
 </body>
 </html>

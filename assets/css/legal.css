@@ -1,0 +1,17 @@
+/* Legal pages: original text unchanged, new frame (plan 9). */
+.legal { padding-top: 24px; }
+.legal__body { max-width: 760px; }
+.legal h1 { font-family: var(--font-title); font-weight: 600; text-transform: uppercase; letter-spacing: var(--track); font-size: 30px; line-height: 1.1; margin-bottom: 16px; }
+.legal h2 { font-family: var(--font-title); font-weight: 600; text-transform: uppercase; letter-spacing: var(--track); font-size: 22px; line-height: 1.2; margin: 44px 0 12px; }
+.legal h3 { font-family: var(--font-title); font-weight: 600; text-transform: uppercase; letter-spacing: var(--track); font-size: 18px; margin: 28px 0 8px; }
+.legal p, .legal li { font-size: 16px; line-height: 1.6; color: var(--text); }
+.legal p + p { margin-top: 12px; }
+.legal ul, .legal ol { margin: 12px 0; padding-left: 1.3em; }
+.legal ul { list-style: square; }
+.legal ol { list-style: decimal; }
+.legal li + li { margin-top: 8px; }
+.legal li::marker { color: var(--text-3); }
+.legal a { color: var(--action); }
+.legal .date { color: var(--text-2); font-size: 14px; margin-bottom: 20px; }
+.legal section { margin-top: 64px; padding-top: 8px; border-top: 1px solid var(--rule); }
+@media (min-width: 1024px) { .legal h1 { font-size: 44px; } .legal p, .legal li { font-size: 17px; } }

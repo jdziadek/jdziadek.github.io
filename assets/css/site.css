@@ -1,0 +1,241 @@
+/* Tokens (plan 3.1). Themes switch with data-theme on <body>; the same selectors work on any element. */
+:root {
+  --ink: #050806;
+  --ready: #96C36C;
+  --danger: #DB5A40;
+  --danger-text: #F08D76;
+  --ally: #63B9C9;
+  --tag: #D9D1BA;
+  --tag-ink: #15170F;
+  --zone: #5CD08C;
+  --health: #8E9E5B;
+  --wait: #E3A548;            /* amber of the "waiting" stripes, same in every theme */
+  --plate-line-a: 13%;        /* rgba(238,230,208,.13) inner line */
+  --bone: #EEE6D0;
+
+  --cut: 12px;
+  --cut-btn: 9px;
+  --contour: 3px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --t-press: 120ms;
+  --t-state: 180ms;
+  --t-panel: 240ms;
+
+  --font-title: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-text: 'Inter', system-ui, sans-serif;
+  --track: .045em;
+
+  --wrap: 1240px;
+  --margin: clamp(16px, 4vw, 48px);
+  --fuse-gutter: 0px;
+  --section-gap: 64px;
+}
+@media (min-width: 1024px) { :root { --section-gap: 96px; } }
+
+[data-theme="studio"] {
+  --bg: #0E0C0A; --bg-1: #16120F; --bg-2: #1F1915; --bg-3: #2A211B;
+  --rule: #3A2E26; --rule-strong: #5D4737;
+  --text: #F0E6D9; --text-2: #B9A893; --text-3: #9A8674;
+  --action: #E07A2E; --action-edge: #A8501C; --action-ink: #1A0E05;
+}
+[data-theme="dead-fuse"] {
+  --bg: #0A0F0C; --bg-1: #121A15; --bg-2: #1B251E; --bg-3: #27342B;
+  --rule: #3B4B3E; --rule-strong: #5D6E5A;
+  --text: #EEE6D0; --text-2: #B7BEAB; --text-3: #859080;
+  --action: #E3A548; --action-edge: #B0762B; --action-ink: #1A1307;
+}
+[data-theme="deadworld"] {
+  --bg: #0A0D0F; --bg-1: #12171A; --bg-2: #1A2226; --bg-3: #232D33;
+  --rule: #2C383E; --rule-strong: #4A5A62;
+  --text: #D5DDE0; --text-2: #9EABB1; --text-3: #7C8A93;
+  --action: #9DBFCE; --action-edge: #6E8E9C; --action-ink: #0A0D0F;
+}
+
+/* Base: fonts, reset, type scale (plan 3.2), layout (3.6), top bar, footer. */
+@font-face { font-family: 'Oswald'; font-weight: 600; font-style: normal; font-display: swap; src: url('/assets/fonts/oswald-600.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 400; font-style: normal; font-display: swap; src: url('/assets/fonts/inter-400.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 600; font-style: normal; font-display: swap; src: url('/assets/fonts/inter-600.woff2') format('woff2'); }
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; color-scheme: dark; }
+body {
+  margin: 0; min-height: 100vh;
+  background-color: var(--bg);
+  background-image: url('/assets/img/weave.png');
+  background-size: 8px 8px;
+  color: var(--text);
+  font: 400 16px/1.5 var(--font-text);
+  transition: background-color var(--t-panel) var(--ease), color var(--t-panel) var(--ease);
+}
+img, svg, video, canvas { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { color: var(--action); }
+:focus-visible { outline: 2px solid var(--action); outline-offset: 2px; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; }
+
+.vh { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: var(--margin); top: -80px; z-index: 50; padding: 12px 16px; background: var(--action); color: var(--action-ink); font-weight: 600; }
+.skip:focus { top: 12px; }
+
+/* type scale */
+.t-title, h2.t-title { font-family: var(--font-title); font-weight: 600; text-transform: uppercase; letter-spacing: var(--track); font-size: 30px; line-height: 1.1; }
+.t-sub { font-family: var(--font-title); font-weight: 600; text-transform: uppercase; letter-spacing: var(--track); font-size: 20px; line-height: 1.15; }
+.t-body { font-size: 16px; line-height: 1.5; max-width: 62ch; }
+.t-caption { font-size: 14px; line-height: 1.45; color: var(--text-2); }
+.t-label { font-size: 13px; line-height: 1.3; font-weight: 600; }
+.t-num { font-family: var(--font-title); font-weight: 600; letter-spacing: var(--track); font-variant-numeric: tabular-nums; }
+@media (min-width: 1024px) {
+  .t-title, h2.t-title { font-size: clamp(36px, 4vw, 52px); line-height: 1.05; }
+  .t-sub { font-size: 26px; }
+  .t-body { font-size: 18px; line-height: 1.55; }
+  .t-caption { font-size: 15px; }
+}
+.muted { color: var(--text-2); }
+
+/* layout */
+.wrap { width: 100%; max-width: calc(var(--wrap) + 2 * var(--margin) + var(--fuse-gutter)); margin: 0 auto; padding-left: calc(var(--margin) + var(--fuse-gutter)); padding-right: var(--margin); }
+.section { margin-top: var(--section-gap); }
+
+/* top bar */
+.topbar { position: relative; z-index: 5; }
+.topbar__in { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 16px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; text-decoration: none; color: var(--text); }
+.brand img { width: 32px; height: 32px; }
+.brand span { font-family: var(--font-title); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: 17px; }
+.lang { display: flex; gap: 4px; }
+.lang a, .lang span { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; font-family: var(--font-title); font-weight: 600; letter-spacing: var(--track); font-size: 16px; text-decoration: none; color: var(--text-2); }
+.lang [aria-current="page"] { color: var(--text); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.lang a:hover { color: var(--action); }
+
+/* footer */
+.foot { margin-top: var(--section-gap); padding: 0 0 48px; }
+.foot__grid { display: grid; gap: 32px; }
+.foot__about { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+.foot__about p { color: var(--text-2); max-width: 40ch; }
+.foot__links { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.foot__links a, .foot__meta a { display: inline-flex; align-items: center; min-height: 48px; }
+.foot__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; color: var(--text-2); font-size: 14px; }
+.foot__meta .lang { margin-left: auto; }
+.foot__meta .lang a, .foot__meta .lang span { min-width: 40px; font-size: 15px; }
+.foot__copy { color: var(--text-3); }
+@media (min-width: 1024px) {
+  .foot__grid { grid-template-columns: 5fr 7fr; align-items: start; }
+  .foot__links { justify-content: flex-end; }
+}
+@media (max-width: 599px) { .foot__meta .lang { margin-left: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 1ms !important; animation-duration: 1ms !important; animation-iteration-count: 1 !important; }
+}
+
+/* Shapes of the "Posterunek" kit (plan 3.3): plate, buttons, state tags, dog tag, slot frame.
+   Technique: the element itself is the 3 px ink contour, ::before is the thin inner line, ::after the fill.
+   All three are clipped with the same two chamfered corners (top-left, bottom-right). Inner cuts are
+   reduced by d*(2-sqrt2) so the diagonals stay parallel. No border-radius, no shadows. */
+.plate, .btn, .media {
+  --c: var(--cut);
+  position: relative; isolation: isolate;
+  background: var(--ink);
+  clip-path: polygon(var(--c) 0, 100% 0, 100% calc(100% - var(--c)), calc(100% - var(--c)) 100%, 0 100%, 0 var(--c));
+}
+.plate { --fill: var(--bg-1); padding: calc(var(--contour) + 1px + var(--pad, 20px)); }
+.plate::before, .plate::after, .btn::before, .btn::after {
+  content: ''; position: absolute; z-index: -1;
+}
+.plate::before, .btn::before {
+  --c2: calc(var(--c) - 1.76px);
+  inset: var(--contour);
+  background: color-mix(in srgb, var(--bone) var(--plate-line-a), var(--fill));
+  clip-path: polygon(var(--c2) 0, 100% 0, 100% calc(100% - var(--c2)), calc(100% - var(--c2)) 100%, 0 100%, 0 var(--c2));
+}
+.plate::after, .btn::after {
+  --c3: calc(var(--c) - 2.34px);
+  inset: calc(var(--contour) + 1px);
+  background: var(--fill);
+  clip-path: polygon(var(--c3) 0, 100% 0, 100% calc(100% - var(--c3)), calc(100% - var(--c3)) 100%, 0 100%, 0 var(--c3));
+}
+.plate--tile { --fill: var(--bg-2); }
+.plate--tight { --pad: 12px; }
+
+/* image or video in an ink contour */
+.media { padding: var(--contour); }
+.media > img, .media > picture, .media > picture > img, .media > video {
+  --c2: calc(var(--c) - 1.76px);
+  display: block; width: 100%; height: 100%;
+  clip-path: polygon(var(--c2) 0, 100% 0, 100% calc(100% - var(--c2)), calc(100% - var(--c2)) 100%, 0 100%, 0 var(--c2));
+}
+.media img { object-fit: cover; background: var(--bg-2); }
+
+/* buttons */
+.btn {
+  --c: var(--cut-btn); --fill: var(--bg-2); --line: var(--rule-strong);
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 0 22px;
+  border: 0; cursor: pointer; text-decoration: none; color: var(--text);
+  font: 600 17px/1 var(--font-title); letter-spacing: var(--track); text-transform: uppercase;
+  white-space: nowrap;
+}
+.btn::before { background: var(--line); }
+.btn:hover { color: var(--text); --fill: var(--bg-3); }
+.btn__label, .btn > .icon { position: relative; transition: transform var(--t-press) var(--ease); }
+.btn:active .btn__label, .btn:active > .icon { transform: translateY(2px); }
+.btn .icon { width: 20px; height: 20px; flex: none; }
+@media (min-width: 600px) { .btn { min-height: 48px; font-size: 18px; } }
+
+/* primary: action fill with a darker 4 px bottom edge, like a pressed tin plate */
+.btn--primary, .btn--primary:hover { color: var(--action-ink); }
+.btn--primary::before { background: var(--action-edge); }
+.btn--primary::after { inset: var(--contour) var(--contour) calc(var(--contour) + 4px) var(--contour); background: var(--action); transition: inset var(--t-press) var(--ease); }
+.btn--primary:active::after { inset: calc(var(--contour) + 2px) var(--contour) calc(var(--contour) + 2px) var(--contour); }
+
+/* disabled: dimmed, says in a second line what it waits for, never disappears */
+.btn--off { cursor: default; flex-direction: column; gap: 4px; padding-top: 8px; padding-bottom: 9px; color: var(--text-2); --fill: var(--bg-1); --line: var(--rule); }
+.btn--off:hover { --fill: var(--bg-1); color: var(--text-2); }
+.btn--off:active .btn__label { transform: none; }
+.btn__why { position: relative; font: 400 13px/1.2 var(--font-text); text-transform: none; letter-spacing: 0; color: var(--text-3); }
+/* waiting = amber diagonal stripes (only for "waits": Steam, DeadWorld) */
+.btn--wait::after { background: url('/assets/img/stripes.png') left top / 12px 12px repeat-y, var(--fill); }
+.btn--wait { padding-left: 34px; }
+
+/* state tags: icon or shape + word + colour as reinforcement */
+.tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  min-height: 28px; padding: 3px 10px;
+  font: 600 13px/1.2 var(--font-text);
+  color: var(--text-2); background: var(--bg-1);
+  border: 1px solid var(--rule-strong);
+  white-space: nowrap;
+}
+.tag .icon { width: 14px; height: 14px; stroke-width: 2.5; }
+.tag--ready { color: var(--ready); border-color: color-mix(in srgb, var(--ready) 55%, var(--bg-1)); }
+.tag--wait { color: var(--text); border-color: color-mix(in srgb, var(--wait) 55%, var(--bg-1)); padding-left: 0; }
+.tag--wait::before { content: ''; align-self: stretch; width: 12px; margin: -3px 2px -3px 0; background: url('/assets/img/stripes.png') left top / 12px 12px repeat-y; }
+.tag--quiet { color: var(--text-2); }
+
+/* dog tag: the only rounded element (plan 3.3), marks a person. Used once: the footer signature */
+.dogtag {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 7px 18px 7px 12px;
+  background: var(--tag); color: var(--tag-ink);
+  border: 2px solid var(--ink);
+  border-radius: 20px 8px 8px 20px;
+  font: 600 18px/1.2 var(--font-title); letter-spacing: .02em;
+}
+.dogtag::before { content: ''; width: 9px; height: 9px; flex: none; border-radius: 50%; background: var(--bg); border: 2px solid var(--ink); }
+
+/* square slot frame, as in the game's inventory */
+.slot {
+  display: grid; place-items: center;
+  width: 76px; height: 76px; padding: 6px;
+  background: var(--bg-2);
+  border: 2px solid var(--rule-strong);
+  outline: 2px solid var(--ink); outline-offset: 0;
+}
+.slot img { width: 100%; height: 100%; object-fit: contain; }
+.slot--on { border-color: var(--action); }
+
+.icon { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }

@@ -1,0 +1,77 @@
+/* the first band is open from the first paint below 1024 px (6.3: phones start with it expanded), so nothing shifts when home.js runs */
+/* Studio home (plan 6). Without JS the bands show their expanded, static state. */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+
+.home-hero { position: relative; display: grid; place-items: center; padding: 0 var(--margin) 24px; }
+.home-hero__logo { position: relative; width: min(100%, 45vh, 548px); min-width: min(100%, 236px); aspect-ratio: 920 / 941; }
+.home-hero__play { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.home-hero__play picture, .home-hero__img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.logo-lit { position: absolute; inset: 0; z-index: 0; }
+/* the full-colour logo is painted from the start underneath; the dimmed copy on top fades out once (same look, early LCP) */
+.js .logo-dim { position: relative; z-index: 1; filter: grayscale(1) brightness(.42); animation: ignite 600ms var(--ease) 200ms both; }
+@keyframes ignite { from { opacity: 1; } to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .js .logo-dim { animation: none; opacity: 0; } }
+.home-hero__intro { position: absolute; z-index: 3; left: 50%; top: 50%; width: min(calc(100vw - 2 * var(--margin)), 960px); aspect-ratio: 16 / 9; transform: translate(-50%, -50%); }
+.home-hero__intro video { width: 100%; height: 100%; object-fit: cover; background: var(--ink); }
+.intro-close { position: absolute; top: 10px; right: 10px; display: grid; place-items: center; width: 48px; height: 48px; border: 0; color: var(--text); background: var(--bg-1); outline: 2px solid var(--ink); cursor: pointer; }
+
+.catalog { display: grid; gap: 12px; }
+.band { position: relative; overflow: hidden; background-color: var(--bg); color: var(--text); border-top: var(--contour) solid var(--ink); border-bottom: var(--contour) solid var(--ink); }
+.band__tags { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* ---- game band */
+.band--game { --band-h: 690px; height: var(--band-h); transition: height var(--t-panel) var(--ease); }
+.band__art { position: absolute; inset: 0; }
+.band__art img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 32%; view-transition-name: df-art; }
+.vt-logo { view-transition-name: df-logo; }
+.band--game::before { content: ''; position: absolute; inset: 0; z-index: 0; background: rgba(5, 8, 6, .45); opacity: 0; transition: opacity var(--t-panel) var(--ease); }
+.band--game::after { content: ''; position: absolute; inset: 0; z-index: 0; background: linear-gradient(0deg, rgba(10, 15, 12, .9) 0%, rgba(10, 15, 12, .5) 60%, rgba(10, 15, 12, .25) 100%); /* image-shade */ }
+.band--game .band__in { position: absolute; inset: 0; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr; align-content: end; gap: 16px; padding-top: 24px; padding-bottom: 24px; }
+.band__main { display: flex; flex-direction: column; gap: 16px; grid-row: 3; align-self: end; }
+.band__more { display: flex; flex-direction: column; gap: 16px; transition: opacity var(--t-state) var(--ease); }
+.band__logo a { display: block; width: min(280px, 72vw); }
+.band__logo img { width: 100%; }
+.band__line { max-width: 38ch; }
+.band__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+.band__stores { display: flex; gap: 24px; }
+.band__store { display: inline-flex; align-items: center; min-height: 48px; font-weight: 600; }
+.band--game .band__tags { grid-row: 1; }
+.band__clip { grid-row: 2; aspect-ratio: 16 / 9; width: 100%; max-height: 34vh; transition: opacity var(--t-state) var(--ease); }
+.band__clip video { width: 100%; height: 100%; object-fit: cover; background: var(--ink); }
+
+/* collapsed (JS only): 200 px phone, 240 px PC; dim 45 %, only logo and tags */
+:is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) { --band-h: 200px; }
+:is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open))::before { opacity: 1; }
+:is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__in { grid-template-rows: auto; align-content: center; }
+:is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__main { grid-row: auto; align-self: center; }
+:is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__more,
+:is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__clip { position: absolute; opacity: 0; visibility: hidden; pointer-events: none; }
+:is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__tags { grid-row: auto; order: 2; }
+:is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__logo a { width: min(220px, 60vw); }
+
+@media (min-width: 1024px) {
+  .band--game { --band-h: min(70vh, 640px); }
+  .band--game::after { background: linear-gradient(90deg, rgba(10, 15, 12, .9) 0%, rgba(10, 15, 12, .6) 40%, rgba(10, 15, 12, .25) 80%); /* image-shade */ }
+  .band--game .band__in { grid-template-columns: minmax(0, 1fr) minmax(0, 46%); grid-template-rows: auto 1fr; align-content: stretch; column-gap: 48px; padding-top: 40px; padding-bottom: 44px; }
+  .band__main { grid-column: 1; grid-row: 1 / 3; }
+  .band--game .band__tags { grid-column: 2; grid-row: 1; justify-content: flex-end; }
+  .band__clip { grid-column: 2; grid-row: 2; align-self: end; max-height: none; }
+  .band__logo a { width: 440px; }
+  :is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) { --band-h: 240px; }
+  :is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__in { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  :is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__main { grid-column: 1; }
+  :is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__tags { grid-column: 2; grid-row: 1; order: 0; }
+  :is(.js .band--game:not(.is-open):not(.band--lead), .js .band--lead.is-shut:not(.is-open), [data-wide] .band--lead:not(.is-open)) .band__logo a { width: 320px; }
+}
+
+/* ---- DeadWorld: contour map drawn once on canvas, lantern follows the pointer (contour.js) */
+.band--dw { height: 200px; display: flex; align-items: center; background-color: var(--bg-1); touch-action: pan-y; }
+.band__map { position: absolute; inset: 0; width: 100%; height: 100%; }
+.band--dw .band__in { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.band__name { font-family: var(--font-title); font-weight: 600; letter-spacing: var(--track); text-transform: uppercase; font-size: 34px; line-height: 1; color: var(--text); }
+@media (min-width: 1024px) { .band--dw { height: 240px; } .band__name { font-size: 52px; } }
+
+@media (prefers-reduced-motion: reduce) { .band--game, .band--game::before, .band__more, .band__clip { transition: none; } }
+
+.e404 { padding-top: 15vh; padding-bottom: 10vh; display: flex; flex-direction: column; gap: 28px; align-items: flex-start; }

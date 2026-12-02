@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
+<title>Dead Fuse: Bomb Battle Royale | Loboo Games</title>
+<meta name="description" content="Taktyczne bomby, zombie i bossowie. Battle Royale z botami i Arena we dwoje.">
+<link rel="canonical" href="https://jdziadek.github.io/pl/dead-fuse/">
+<link rel="alternate" hreflang="en" href="https://jdziadek.github.io/dead-fuse/">
+<link rel="alternate" hreflang="pl" href="https://jdziadek.github.io/pl/dead-fuse/">
+<link rel="alternate" hreflang="x-default" href="https://jdziadek.github.io/dead-fuse/">
+<meta name="theme-color" content="#0A0F0C">
+<meta name="apple-itunes-app" content="app-id=6834590273">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Loboo Games">
+<meta property="og:title" content="Dead Fuse: Bomb Battle Royale | Loboo Games">
+<meta property="og:description" content="Taktyczne bomby, zombie i bossowie. Battle Royale z botami i Arena we dwoje.">
+<meta property="og:url" content="https://jdziadek.github.io/pl/dead-fuse/">
+<meta property="og:image" content="https://jdziadek.github.io/assets/og/dead-fuse.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/oswald-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css?v=d627b18cdf">
+<link rel="stylesheet" href="/assets/css/dead-fuse.css?v=1ef9294145">
+<script src="/assets/js/device.js?v=34d063add7"></script>
+<script type="module" src="/assets/js/site.js?v=34d063add7"></script>
+<script type="module" src="/assets/js/dead-fuse.js?v=34d063add7"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dead Fuse: Bomb Battle Royale","description":"Taktyczne bomby, zombie i bossowie. Battle Royale z botami i Arena we dwoje.","genre":"Action","gamePlatform":["Android","iOS"],"operatingSystem":["Android","iOS"],"applicationCategory":"Game","inLanguage":["en","pl","de","fr","es","pt-BR","it","ru","ja","ko"],"author":{"@type":"Organization","name":"Loboo Games","url":"https://jdziadek.github.io/"},"publisher":{"@type":"Organization","name":"Loboo Games"},"image":"https://jdziadek.github.io/assets/og/dead-fuse.jpg","url":"https://jdziadek.github.io/pl/dead-fuse/","sameAs":["https://play.google.com/store/apps/details?id=com.loboo.fusedead","https://apps.apple.com/app/id6834590273"]}</script>
+</head>
+<body data-theme="dead-fuse" class="page-dead-fuse">
+<a class="skip" href="#main">Przejdź do treści</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="vh" aria-hidden="true" focusable="false">
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM16 9a4.5 4.5 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h10v11H9zM5 15V4h10"/></symbol>
+<symbol id="i-bomb" viewBox="0 0 24 24"><circle cx="11" cy="15" r="6.5"/><path d="M9.2 8.7V6.6h3.6v2.1"/><path d="M11 6.6c0-2.4 1.6-3.6 3.6-3"/><path d="M17.6 2.2v1.2M19.6 4.3h-1.2M17.6 6.4v-1.2"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v3.5H8"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM12 7.5V12l3 2"/></symbol>
+</svg>
+<header class="topbar topbar--over" id="top"><div class="wrap topbar__in"><a class="brand" href="/pl/"><img src="/assets/img/wolf-head-96.webp" width="96" height="96" alt=""><span>Loboo Games</span></a><nav class="lang" aria-label="Język"><a href="/dead-fuse/" lang="en" hreflang="en">EN</a><a href="/pl/dead-fuse/" aria-current="page" lang="pl" hreflang="pl">PL</a></nav></div></header>
+<div class="stickybar" data-sticky hidden><div class="wrap stickybar__in"><a class="stickybar__logo" href="#top"><img src="/assets/img/dead-fuse-logo-320.webp" width="320" height="110" alt="Dead Fuse" loading="lazy" decoding="async"></a><a class="btn btn--primary" href="#get"><span class="btn__label">Pobierz grę</span></a></div></div>
+<div class="fuse" data-fuse hidden aria-hidden="false">
+  <div class="fuse__rope"><span class="fuse__burnt"></span></div>
+  <span class="fuse__embers"></span><span class="fuse__spark"></span>
+  <span class="fuse__bomb"><img src="/assets/img/bomb-standard.webp" width="128" height="128" alt=""></span>
+  <nav class="fuse__marks" aria-label="Sekcje"><a class="fuse__mark" href="#bombs" data-sec="bombs"><span class="fuse__name">Bomby</span></a><a class="fuse__mark" href="#battle-royale" data-sec="battle-royale"><span class="fuse__name">Battle Royale</span></a><a class="fuse__mark" href="#arenas" data-sec="arenas"><span class="fuse__name">Areny</span></a><a class="fuse__mark" href="#build" data-sec="build"><span class="fuse__name">Rozwój</span></a><a class="fuse__mark" href="#media" data-sec="media"><span class="fuse__name">Media</span></a><a class="fuse__mark" href="#get" data-sec="get"><span class="fuse__name">Pobierz grę</span></a></nav>
+</div>
+<main id="main">
+  <section class="df-hero" aria-labelledby="df-name">
+<picture class="df-hero__art">
+  <source type="image/avif" media="(max-width: 599px)" srcset="/assets/img/key-art-portrait-900.avif">
+  <source type="image/webp" media="(max-width: 599px)" srcset="/assets/img/key-art-portrait-900.webp">
+  <source type="image/avif" srcset="/assets/img/key-art-900.avif 900w, /assets/img/key-art-1600.avif 1600w, /assets/img/key-art-2400.avif 2400w" sizes="100vw">
+  <img src="/assets/img/key-art-1600.webp" srcset="/assets/img/key-art-900.webp 900w, /assets/img/key-art-1600.webp 1600w, /assets/img/key-art-2400.webp 2400w" sizes="100vw" width="1600" height="517" alt="Logo Dead Fuse nad czterema bossami gry na deszczowym placu bazy wojskowej o zmierzchu." fetchpriority="high">
+</picture>
+<div class="round-stage" hidden data-round data-i18n="{&quot;win&quot;:&quot;Plac czysty&quot;,&quot;own&quot;:&quot;Zabity własną bombą&quot;,&quot;overrun&quot;:&quot;Dopadły cię zombie&quot;,&quot;full&quot;:&quot;W pełnej grze jest 50 walczących, pięć Aren i czterech bossów.&quot;,&quot;again&quot;:&quot;Zagraj ponownie&quot;,&quot;time&quot;:&quot;Czas&quot;,&quot;bombs&quot;:&quot;Użyte bomby&quot;,&quot;hp&quot;:&quot;Życie&quot;,&quot;stock&quot;:&quot;Bomby&quot;,&quot;keys&quot;:&quot;WASD lub strzałki: ruch. Spacja: bomba.&quot;,&quot;touch&quot;:&quot;Przesuń palec po lewej: ruch. Dotknij bomby, by ją postawić.&quot;,&quot;board&quot;:&quot;Runda: twój żołnierz, pięć zombie, skrzynie i mury&quot;,&quot;place&quot;:&quot;Postaw bombę&quot;,&quot;close&quot;:&quot;Zamknij&quot;}"></div>
+    <div class="wrap df-hero__in">
+      <h1 id="df-name" class="df-hero__logo"><span class="vh">Dead Fuse: Bomb Battle Royale</span><img src="/assets/img/dead-fuse-logo-1024.webp" srcset="/assets/img/dead-fuse-logo-512.webp 512w, /assets/img/dead-fuse-logo-640.webp 640w, /assets/img/dead-fuse-logo-1024.webp 1024w" sizes="(min-width: 1024px) 520px, 300px" width="1024" height="354" alt="" class="vt-logo"></h1>
+      <p class="df-hero__lead t-body">Taktyczne bomby, zombie i bossowie. Battle Royale z botami i Arena we dwoje.</p>
+<div class="cta-row">
+  <a class="btn btn--primary" data-cta="get-hero" href="#get"><span class="btn__label">Pobierz grę</span></a>
+  <a class="btn " data-store="gp" href="https://play.google.com/store/apps/details?id=com.loboo.fusedead&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral" rel="noopener"><span class="btn__label">Pobierz z Google Play</span></a>
+  <a class="btn " data-store="as" href="https://apps.apple.com/app/id6834590273" rel="noopener"><span class="btn__label">Zobacz w App Store</span></a>
+</div>
+<div class="cta-row cta-row--second"><button class="btn" type="button" data-demo="round" hidden><svg class="icon" aria-hidden="true"><use href="#i-bomb"></use></svg><span class="btn__label">Zagraj rundę tutaj</span></button><span class="tag tag--wait">Wkrótce na Steam</span></div>
+    </div>
+  </section>
+
+  <section class="section df-sec df-bombs" id="bombs" aria-labelledby="bombs-title">
+    <div class="wrap df-grid">
+      <div class="df-text">
+        <h2 id="bombs-title" class="t-title">Każdy wybuch zmienia pole walki</h2>
+        <p class="t-body">Dead Fuse to taktyczna gra akcji z widokiem z góry, w której główną bronią jest bomba. Podkładasz ładunki, wysadzasz przeszkody, odcinasz rywalom drogę ucieczki i uciekasz przed własnym ogniem, zanim lont dojdzie do końca.</p>
+<dl class="fx"><div><dt>Standard</dt><dd>Krzyżowy wybuch zapala trafione pola.</dd></div><div><dt>Mróz</dt><dd>Mroźny wybuch spowalnia wrogów i gasi ogień.</dd></div><div><dt>Napalm</dt><dd>Rozlewa napalm i zostawia płonące pola.</dd></div><div><dt>Superbomba</dt><dd>Silny wybuch o zwiększonym zasięgu.</dd></div><div><dt>Bomba Tesli</dt><dd>Krótki zapalnik i impuls elektryczny o dużym zasięgu.</dd></div></dl>
+      </div>
+      <div class="df-demo">
+<div class="slots" role="radiogroup" aria-label="Rodzaj bomby"><button class="slots__item" type="button" role="radio" aria-checked="true" data-bomb="standard" data-name="Standard" data-fx="Krzyżowy wybuch zapala trafione pola." disabled><span class="slot slot--on"><img src="/assets/img/bomb-standard.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Standard</span></button><button class="slots__item" type="button" role="radio" aria-checked="false" data-bomb="frost" data-name="Mróz" data-fx="Mroźny wybuch spowalnia wrogów i gasi ogień." disabled><span class="slot"><img src="/assets/img/bomb-frost.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Mróz</span></button><button class="slots__item" type="button" role="radio" aria-checked="false" data-bomb="napalm" data-name="Napalm" data-fx="Rozlewa napalm i zostawia płonące pola." disabled><span class="slot"><img src="/assets/img/bomb-napalm.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Napalm</span></button><button class="slots__item" type="button" role="radio" aria-checked="false" data-bomb="mega" data-name="Superbomba" data-fx="Silny wybuch o zwiększonym zasięgu." disabled><span class="slot"><img src="/assets/img/bomb-mega.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Superbomba</span></button><button class="slots__item" type="button" role="radio" aria-checked="false" data-bomb="tesla" data-name="Bomba Tesli" data-fx="Krótki zapalnik i impuls elektryczny o dużym zasięgu." disabled><span class="slot"><img src="/assets/img/bomb-tesla.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Bomba Tesli</span></button></div>
+<p class="slots__fx t-caption" aria-live="polite"><strong>Standard</strong> Krzyżowy wybuch zapala trafione pola.</p>
+        <div class="media demo-frame demo-frame--yard" data-module="lab" data-label="Poligon 11 na 7 pól. Strzałki: wybór pola, Enter lub spacja: bomba." data-demo-slot="lab"><img src="/assets/img/yard-static.webp" width="1100" height="700" alt="Poligon: skrzynie, mury, trzy zombie i trzy beczki" loading="lazy" decoding="async"></div>
+<div class="yard-foot"><ul class="barrels"><li><img src="/assets/img/barrel-red.webp" width="64" height="80" alt="" class="legend__barrel" loading="lazy" decoding="async"><span>ogień</span></li><li><img src="/assets/img/barrel-green.webp" width="64" height="80" alt="" class="legend__barrel" loading="lazy" decoding="async"><span>trująca chmura</span></li><li><img src="/assets/img/barrel-blue.webp" width="64" height="80" alt="" class="legend__barrel" loading="lazy" decoding="async"><span>nic</span></li></ul><button class="btn" type="button" data-yard-reset hidden><svg class="icon" aria-hidden="true"><use href="#i-reset"></use></svg><span class="btn__label">Wyczyść plac</span></button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section df-sec df-br" id="battle-royale" aria-labelledby="br-title">
+    <div class="wrap df-grid">
+      <div class="df-text">
+        <h2 id="br-title" class="t-title">50 walczących na jednej mapie</h2>
+        <p class="t-body">Wybierz punkt zrzutu i wejdź na dużą mapę z lasami, bagnami, lotniskiem, bazą wojskową, zamkiem i podziemiami. Na mapie jest około 150 tysięcy przeszkód do wysadzenia, więc każdy wybuch zmienia drogę do celu.</p>
+        <p class="t-caption">Przeciwnikami w tym trybie są boty.</p>
+        <p><span class="tag tag--quiet">Battle Royale online z innymi graczami jest w wersji BETA.</span></p>
+      </div>
+      <div class="df-demo" data-demo-slot="br">
+<figure class="br-map" data-module="br" data-i18n="{&quot;drop&quot;:&quot;Skocz&quot;,&quot;again&quot;:&quot;Skocz jeszcze raz&quot;,&quot;place&quot;:&quot;Miejsce&quot;,&quot;win&quot;:&quot;Ostatni żywy&quot;,&quot;alive&quot;:&quot;Żywi&quot;}">
+  <div class="plate br-plate">
+    <div class="br-map__frame"><div class="media br-map__img"><img src="/assets/img/br-map-720.webp" sizes="(min-width: 1024px) 480px, 80vw" width="720" height="720" alt="Mapa Battle Royale z ośmioma punktami zrzutu na brzegu" loading="lazy" decoding="async"></div><div class="br-map__drops" role="radiogroup" aria-label="Punkt zrzutu"><span class="drop drop--n1"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="1: Północ · zachodnia połowa" data-drop="0" disabled>1</button></span><span class="drop drop--n2"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="2: Północ · wschodnia połowa" data-drop="1" disabled>2</button></span><span class="drop drop--e1"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="3: Wschód · północna połowa" data-drop="2" disabled>3</button></span><span class="drop drop--e2"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="4: Wschód · południowa połowa" data-drop="3" disabled>4</button></span><span class="drop drop--s1"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="5: Południe · wschodnia połowa" data-drop="4" disabled>5</button></span><span class="drop drop--s2"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="6: Południe · zachodnia połowa" data-drop="5" disabled>6</button></span><span class="drop drop--w1"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="7: Zachód · południowa połowa" data-drop="6" disabled>7</button></span><span class="drop drop--w2"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="8: Zachód · północna połowa" data-drop="7" disabled>8</button></span></div></div>
+  <div class="br-ctl">
+    <button class="btn" type="button" data-br-go disabled><span class="btn__label">Skocz</span></button>
+    <p class="br-count"><span class="t-num" data-br-count>50 / 50</span> <span class="t-label">Żywi</span></p>
+    <label class="br-time"><span class="vh">Czas meczu</span><input type="range" min="0" max="400" value="0" step="1" data-br-time disabled aria-label="Czas meczu"></label>
+  </div>
+  </div>
+  <figcaption class="t-caption">Uproszczony model meczu</figcaption>
+</figure>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="section df-sec df-arenas" id="arenas" aria-labelledby="arenas-title">
+    <div class="wrap">
+      <div class="df-text df-text--wide">
+        <h2 id="arenas-title" class="t-title">Bossowie na końcu każdej Areny</h2>
+        <p class="t-body">Bagno, Lotnisko, Las, Cmentarz i Baza wojskowa to osobne kampanie od 12 do 15 fal zombie i mutantów. Na ich końcu czekają Matka Zarazy, Rdzawy Kolos, Matriarcha Szarańczy i Tytan Zgliszcz.</p>
+      </div>
+<ul class="arenas"><li class="arena">
+  <div class="media arena__img"><img src="/assets/img/arena-marsh.webp" sizes="(min-width: 1024px) 230px, 180px" width="464" height="696" alt="" loading="lazy" decoding="async"></div>
+  <h3 class="arena__name t-sub">Bagno</h3>
+  <p class="arena__boss t-caption">Boss: Matka Zarazy</p>
+  <p class="arena__waves t-label"><span class="t-num">12</span> fal</p>
+</li><li class="arena">
+  <div class="media arena__img"><img src="/assets/img/arena-airfield.webp" sizes="(min-width: 1024px) 230px, 180px" width="462" height="693" alt="" loading="lazy" decoding="async"></div>
+  <h3 class="arena__name t-sub">Lotnisko</h3>
+  <p class="arena__boss t-caption">Boss: Rdzawy Kolos</p>
+  <p class="arena__waves t-label"><span class="t-num">12</span> fal</p>
+</li><li class="arena">
+  <div class="media arena__img"><img src="/assets/img/arena-forest.webp" sizes="(min-width: 1024px) 230px, 180px" width="476" height="714" alt="" loading="lazy" decoding="async"></div>
+  <h3 class="arena__name t-sub">Las</h3>
+  <p class="arena__boss t-caption">Boss: Matriarcha Szarańczy</p>
+  <p class="arena__waves t-label"><span class="t-num">12</span> fal</p>
+</li><li class="arena">
+  <div class="media arena__img"><img src="/assets/img/arena-cemetery.webp" sizes="(min-width: 1024px) 230px, 180px" width="474" height="711" alt="" loading="lazy" decoding="async"></div>
+  <h3 class="arena__name t-sub">Cmentarz</h3>
+  <p class="arena__boss t-caption">Boss: Tytan Zgliszcz</p>
+  <p class="arena__waves t-label"><span class="t-num">12</span> fal</p>
+</li><li class="arena">
+  <div class="media arena__img"><img src="/assets/img/arena-military.webp" sizes="(min-width: 1024px) 230px, 180px" width="484" height="726" alt="" loading="lazy" decoding="async"></div>
+  <h3 class="arena__name t-sub">Baza wojskowa</h3>
+  <p class="arena__boss t-caption">Finał: czterej bossowie</p>
+  <p class="arena__waves t-label"><span class="t-num">15</span> fal</p>
+</li></ul>
+      <div class="df-grid df-grid--flip">
+<figure class="df-demo boss-stage" data-module="bosses" data-bosses="[{&quot;id&quot;:&quot;mother&quot;,&quot;atlas&quot;:&quot;boss-mother&quot;,&quot;foot&quot;:2,&quot;windup&quot;:0.85,&quot;area&quot;:{&quot;kind&quot;:&quot;front&quot;,&quot;w&quot;:3,&quot;d&quot;:2,&quot;shift&quot;:0},&quot;name&quot;:&quot;Matka Zarazy&quot;},{&quot;id&quot;:&quot;colossus&quot;,&quot;atlas&quot;:&quot;boss-colossus&quot;,&quot;foot&quot;:3,&quot;windup&quot;:0.55,&quot;area&quot;:{&quot;kind&quot;:&quot;ring&quot;,&quot;r&quot;:2},&quot;name&quot;:&quot;Rdzawy Kolos&quot;},{&quot;id&quot;:&quot;matriarch&quot;,&quot;atlas&quot;:&quot;boss-matriarch&quot;,&quot;foot&quot;:3,&quot;windup&quot;:0.55,&quot;area&quot;:{&quot;kind&quot;:&quot;front&quot;,&quot;w&quot;:3,&quot;d&quot;:2,&quot;shift&quot;:0},&quot;name&quot;:&quot;Matriarcha Szarańczy&quot;},{&quot;id&quot;:&quot;titan&quot;,&quot;atlas&quot;:&quot;boss-titan&quot;,&quot;foot&quot;:3,&quot;windup&quot;:1.15,&quot;area&quot;:{&quot;kind&quot;:&quot;front&quot;,&quot;w&quot;:4,&quot;d&quot;:2,&quot;shift&quot;:0},&quot;name&quot;:&quot;Tytan Zgliszcz&quot;}]">
+  <div class="boss-tabs" role="tablist" aria-label="Bossowie"><button class="boss-tab t-label" type="button" role="tab" id="boss-tab-mother" aria-controls="boss-panel" aria-selected="true" tabindex="0" data-boss="mother" disabled>Matka Zarazy</button><button class="boss-tab t-label" type="button" role="tab" id="boss-tab-colossus" aria-controls="boss-panel" aria-selected="false" tabindex="-1" data-boss="colossus" disabled>Rdzawy Kolos</button><button class="boss-tab t-label" type="button" role="tab" id="boss-tab-matriarch" aria-controls="boss-panel" aria-selected="false" tabindex="-1" data-boss="matriarch" disabled>Matriarcha Szarańczy</button><button class="boss-tab t-label" type="button" role="tab" id="boss-tab-titan" aria-controls="boss-panel" aria-selected="false" tabindex="-1" data-boss="titan" disabled>Tytan Zgliszcz</button></div>
+  <div class="media demo-frame boss-frame" id="boss-panel" role="tabpanel" aria-labelledby="boss-tab-mother"><img src="/assets/img/shots/pl-01-play-1280.webp" srcset="/assets/img/shots/pl-01-play-640.webp 640w, /assets/img/shots/pl-01-play-1280.webp 1280w" sizes="(min-width: 1024px) 60vw, 100vw" width="1280" height="580" alt="Bossowie na końcu każdej Areny" loading="lazy" decoding="async"></div>
+  <div class="boss-foot"><button class="btn" type="button" data-boss-attack disabled><span class="btn__label">Pokaż atak</span></button>
+  <p class="t-caption legend"><span class="legend__cell" aria-hidden="true"></span>Czerwone pola pokazują obszar ataku</p></div>
+</figure>
+        <div class="df-text df-duo">
+          <h3 class="t-sub">Arena we dwoje ze znajomym</h3>
+          <p class="t-body">Zaproś znajomego i przejdźcie Areny razem. Powalony partner wraca do walki po fali, a wspólne wyniki trafiają do osobnego rankingu par.</p>
+          <div class="media demo-frame"><img src="/assets/img/shots/pl-07-play-1280.webp" srcset="/assets/img/shots/pl-07-play-640.webp 640w, /assets/img/shots/pl-07-play-1280.webp 1280w" sizes="(min-width: 1024px) 60vw, 100vw" width="1280" height="580" alt="Arena we dwoje ze znajomym" loading="lazy" decoding="async"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section df-sec df-build" id="build" aria-labelledby="build-title" data-module="planner">
+    <div class="wrap df-grid">
+      <div class="df-text">
+        <h2 id="build-title" class="t-title">Karty ulepszeń za każdy awans</h2>
+        <p class="t-body">Za awanse wybierasz karty ulepszeń i łączysz je z wyposażeniem oraz umiejętnościami aktywnymi.</p>
+      </div>
+      <div class="df-demo" data-demo-slot="cards"><div class="media demo-frame" data-cards><img src="/assets/img/shots/pl-04-play-1280.webp" srcset="/assets/img/shots/pl-04-play-640.webp 640w, /assets/img/shots/pl-04-play-1280.webp 1280w" sizes="(min-width: 1024px) 60vw, 100vw" width="1280" height="580" alt="Karty ulepszeń za każdy awans" loading="lazy" decoding="async"></div></div>
+    </div>
+    <div class="wrap df-trees">
+      <h3 class="t-sub">Drzewka rozwoju</h3>
+      <div class="planner-slot" data-lang="pl" data-i18n="{&quot;perks.passive&quot;:&quot;Pasywny&quot;,&quot;perks.active&quot;:&quot;Aktywny&quot;,&quot;perks.cooldown&quot;:&quot;Odnowienie: {0} s&quot;,&quot;perks.or&quot;:&quot;Albo&quot;,&quot;perks.rank&quot;:&quot;Ranga: {0} / {1}&quot;,&quot;cards.title&quot;:&quot;Wybierz ulepszenie&quot;,&quot;cards.points&quot;:&quot;{0} pkt&quot;,&quot;reactions&quot;:&quot;Reakcje&quot;,&quot;reaction.on&quot;:&quot;Aktywna&quot;,&quot;reaction.off&quot;:&quot;Nieaktywna&quot;,&quot;reaction.progress&quot;:&quot;{0}: {1} / {2} pkt&quot;,&quot;plan.copy&quot;:&quot;Kopiuj link&quot;,&quot;plan.copied&quot;:&quot;Skopiowano link&quot;,&quot;plan.reset&quot;:&quot;Wyczyść&quot;,&quot;plan.hint&quot;:&quot;Kliknięcie dodaje rangę, prawy przycisk lub przytrzymanie ją cofa.&quot;,&quot;plan.need.points&quot;:&quot;Brak punktów&quot;,&quot;plan.need.max&quot;:&quot;Maksymalna ranga&quot;,&quot;plan.need.level&quot;:&quot;Wymagany poziom 5&quot;,&quot;plan.need.gate&quot;:&quot;Wydaj {0} pkt w tym drzewku&quot;,&quot;plan.need.parent&quot;:&quot;Odblokuj jeden połączony poprzedni perk&quot;,&quot;plan.need.excl&quot;:&quot;Wyklucza się z: {0}&quot;,&quot;plan.need.remove&quot;:&quot;Zależą od niego inne rangi&quot;,&quot;plan.tier&quot;:&quot;Tier {0}&quot;,&quot;ui.close&quot;:&quot;Zamknij&quot;,&quot;df.sec.trees&quot;:&quot;Drzewka rozwoju&quot;}"><div class="media demo-frame" data-demo-slot="planner"><img src="/assets/img/shots/pl-05-play-1280.webp" srcset="/assets/img/shots/pl-05-play-640.webp 640w, /assets/img/shots/pl-05-play-1280.webp 1280w" sizes="(min-width: 1024px) 60vw, 100vw" width="1280" height="580" alt="Sześć drzewek rozwoju" loading="lazy" decoding="async"></div></div>
+    </div>
+  </section>
+
+  <section class="section df-sec df-media" id="media" aria-labelledby="media-title">
+    <div class="wrap df-media__head"><h2 id="media-title" class="t-title">Zrzuty i wideo</h2><div class="strip-nav" hidden><button class="btn strip-nav__btn" type="button" data-strip="-1" aria-label="Poprzedni zrzut"><svg class="icon icon--flip" aria-hidden="true"><use href="#i-chevron"></use></svg></button><button class="btn strip-nav__btn" type="button" data-strip="1" aria-label="Następny zrzut"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></div></div>
+<ul class="strip" aria-label="Zrzuty i wideo"><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/pl-01-1280.webp" data-shot="/assets/img/shots/pl-01-1280.webp"><img src="/assets/img/shots/pl-01-640.webp" srcset="/assets/img/shots/pl-01-640.webp 640w, /assets/img/shots/pl-01-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Bossowie na końcu każdej Areny" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/pl-02-1280.webp" data-shot="/assets/img/shots/pl-02-1280.webp"><img src="/assets/img/shots/pl-02-640.webp" srcset="/assets/img/shots/pl-02-640.webp 640w, /assets/img/shots/pl-02-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Każdy wybuch zmienia pole walki" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/pl-03-1280.webp" data-shot="/assets/img/shots/pl-03-1280.webp"><img src="/assets/img/shots/pl-03-640.webp" srcset="/assets/img/shots/pl-03-640.webp 640w, /assets/img/shots/pl-03-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="50 walczących na jednej mapie" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/pl-04-1280.webp" data-shot="/assets/img/shots/pl-04-1280.webp"><img src="/assets/img/shots/pl-04-640.webp" srcset="/assets/img/shots/pl-04-640.webp 640w, /assets/img/shots/pl-04-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Karty ulepszeń za każdy awans" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/pl-05-1280.webp" data-shot="/assets/img/shots/pl-05-1280.webp"><img src="/assets/img/shots/pl-05-640.webp" srcset="/assets/img/shots/pl-05-640.webp 640w, /assets/img/shots/pl-05-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Sześć drzewek rozwoju" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/pl-06-1280.webp" data-shot="/assets/img/shots/pl-06-1280.webp"><img src="/assets/img/shots/pl-06-640.webp" srcset="/assets/img/shots/pl-06-640.webp 640w, /assets/img/shots/pl-06-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Wyposażenie i cztery rodzaje bomb" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/pl-07-1280.webp" data-shot="/assets/img/shots/pl-07-1280.webp"><img src="/assets/img/shots/pl-07-640.webp" srcset="/assets/img/shots/pl-07-640.webp 640w, /assets/img/shots/pl-07-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Arena we dwoje ze znajomym" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/pl-08-1280.webp" data-shot="/assets/img/shots/pl-08-1280.webp"><img src="/assets/img/shots/pl-08-640.webp" srcset="/assets/img/shots/pl-08-640.webp 640w, /assets/img/shots/pl-08-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Battle Royale, Areny i online" loading="lazy" decoding="async"></a></li></ul>
+    <div class="wrap"></div>
+<dialog class="shot-dialog" aria-label="Zrzut ekranu"><div class="shot-dialog__frame media"><img src="/assets/img/shots/pl-01-1280.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><p class="shot-dialog__cap t-caption"></p><div class="shot-dialog__bar"><button class="btn" type="button" data-move="-1" aria-label="Poprzedni zrzut"><svg class="icon icon--flip" aria-hidden="true"><use href="#i-chevron"></use></svg></button><button class="btn" type="button" data-move="1" aria-label="Następny zrzut"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button><button class="btn" type="button" data-close aria-label="Zamknij"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div></dialog>
+  </section>
+
+  <section class="section df-sec df-get" id="get" aria-label="Pobierz grę">
+    <div class="wrap">
+      <div class="df-get__head"><span class="get-blast" aria-hidden="true"></span><h2 id="get-title" class="t-title">Dead Fuse: Bomb Battle Royale</h2>
+      <p class="df-get__promise t-sub">W BR przewagi nie kupisz. Wyjście zaplanuj.</p></div>
+<ul class="stores"><li class="plate store"><h3 class="t-sub">Google Play</h3><p class="t-caption">Android</p><a class="btn " data-store="gp" href="https://play.google.com/store/apps/details?id=com.loboo.fusedead&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral" rel="noopener"><span class="btn__label">Pobierz z Google Play</span></a><figure class="qr"><img src="/assets/img/qr-googlePlay.svg" width="196" height="196" alt="QR: Google Play" loading="lazy" decoding="async"><figcaption class="t-caption">Zeskanuj telefonem</figcaption></figure></li><li class="plate store"><h3 class="t-sub">App Store</h3><p class="t-caption">iPhone, iPad</p><a class="btn " data-store="as" href="https://apps.apple.com/app/id6834590273" rel="noopener"><span class="btn__label">Zobacz w App Store</span></a><figure class="qr"><img src="/assets/img/qr-appStore.svg" width="132" height="132" alt="QR: App Store" loading="lazy" decoding="async"><figcaption class="t-caption">Zeskanuj telefonem</figcaption></figure></li><li class="plate store store--wait"><h3 class="t-sub">Steam</h3><p class="t-caption">Windows</p><span class="btn btn--off btn--wait" role="link" aria-disabled="true"><span class="btn__label">Wkrótce na Steam</span><span class="btn__why">Czeka na kartę sklepu</span></span></li></ul>
+      <div class="df-get__notes">
+        <p class="t-body">Codziennie masz 3 mecze bez opłat, wspólne dla Battle Royale z botami i Aren solo. Potem możesz obejrzeć dobrowolną reklamę za kolejny mecz. Bez internetu zagrasz do 3 dodatkowych meczów dziennie. Jednorazowy zakup wersji pełnej usuwa limit i reklamy, ale nie dodaje statystyk ani przedmiotów. Reklamy, zakup i przywrócenie zakupu wymagają internetu.</p>
+        <p class="t-caption">Języki gry: polski, angielski, niemiecki, francuski, hiszpański, portugalski (Brazylia), włoski, rosyjski, japoński i koreański.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="wrap">
+  <div class="foot__grid">
+    <div class="foot__about"><span class="dogtag">Jakub Dziadek</span><p>Loboo Games to Jakub Dziadek, samodzielny twórca gier z Polski.</p></div>
+    <ul class="foot__links" aria-label="Kontakt i kanały"><li><a href="mailto:loboogamesstudio@gmail.com">loboogamesstudio@gmail.com</a></li><li><a href="https://www.youtube.com/@LobooGames" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/loboogamesstudio/" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@loboogamesstudio" rel="noopener">TikTok</a></li></ul>
+  </div>
+  <div class="foot__meta"><a href="/privacy-policy.html">Polityka prywatności</a><a href="/account-deletion.html">Usuwanie danych konta</a><p class="lang"><a href="/dead-fuse/" lang="en" hreflang="en">EN</a><a href="/pl/dead-fuse/" aria-current="page" lang="pl" hreflang="pl">PL</a></p><span class="foot__copy">© 2026 Loboo Games</span></div>
+</div></footer>
+
+</body>
+</html>
