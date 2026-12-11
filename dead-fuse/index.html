@@ -1,211 +1,1081 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'">
-<title>Dead Fuse: Bomb Battle Royale | Loboo Games</title>
-<meta name="description" content="Tactical bombs, zombies and bosses. Battle Royale with bots and 2-player Arena.">
-<link rel="canonical" href="https://jdziadek.github.io/dead-fuse/">
-<link rel="alternate" hreflang="en" href="https://jdziadek.github.io/dead-fuse/">
-<link rel="alternate" hreflang="pl" href="https://jdziadek.github.io/pl/dead-fuse/">
-<link rel="alternate" hreflang="x-default" href="https://jdziadek.github.io/dead-fuse/">
-<meta name="theme-color" content="#0A0F0C">
-<meta name="apple-itunes-app" content="app-id=6834590273">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Loboo Games">
-<meta property="og:title" content="Dead Fuse: Bomb Battle Royale | Loboo Games">
-<meta property="og:description" content="Tactical bombs, zombies and bosses. Battle Royale with bots and 2-player Arena.">
-<meta property="og:url" content="https://jdziadek.github.io/dead-fuse/">
-<meta property="og:image" content="https://jdziadek.github.io/assets/og/dead-fuse.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/oswald-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css?v=d627b18cdf">
-<link rel="stylesheet" href="/assets/css/dead-fuse.css?v=1ef9294145">
-<script src="/assets/js/device.js?v=34d063add7"></script>
-<script type="module" src="/assets/js/site.js?v=34d063add7"></script>
-<script type="module" src="/assets/js/dead-fuse.js?v=34d063add7"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Dead Fuse: Bomb Battle Royale","description":"Tactical bombs, zombies and bosses. Battle Royale with bots and 2-player Arena.","genre":"Action","gamePlatform":["Android","iOS"],"operatingSystem":["Android","iOS"],"applicationCategory":"Game","inLanguage":["en","pl","de","fr","es","pt-BR","it","ru","ja","ko"],"author":{"@type":"Organization","name":"Loboo Games","url":"https://jdziadek.github.io/"},"publisher":{"@type":"Organization","name":"Loboo Games"},"image":"https://jdziadek.github.io/assets/og/dead-fuse.jpg","url":"https://jdziadek.github.io/dead-fuse/","sameAs":["https://play.google.com/store/apps/details?id=com.loboo.fusedead","https://apps.apple.com/app/id6834590273"]}</script>
-</head>
-<body data-theme="dead-fuse" class="page-dead-fuse">
-<a class="skip" href="#main">Skip to content</a>
-<svg xmlns="http://www.w3.org/2000/svg" class="vh" aria-hidden="true" focusable="false">
-<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></symbol>
-<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
-<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
-<symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
-<symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
-<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4zM16 9a4.5 4.5 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></symbol>
-<symbol id="i-copy" viewBox="0 0 24 24"><path d="M9 9h10v11H9zM5 15V4h10"/></symbol>
-<symbol id="i-bomb" viewBox="0 0 24 24"><circle cx="11" cy="15" r="6.5"/><path d="M9.2 8.7V6.6h3.6v2.1"/><path d="M11 6.6c0-2.4 1.6-3.6 3.6-3"/><path d="M17.6 2.2v1.2M19.6 4.3h-1.2M17.6 6.4v-1.2"/></symbol>
-<symbol id="i-reset" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4v3.5H8"/></symbol>
-<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-<symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17zM12 7.5V12l3 2"/></symbol>
-</svg>
-<header class="topbar topbar--over" id="top"><div class="wrap topbar__in"><a class="brand" href="/"><img src="/assets/img/wolf-head-96.webp" width="96" height="96" alt=""><span>Loboo Games</span></a><nav class="lang" aria-label="Language"><a href="/dead-fuse/" aria-current="page" lang="en" hreflang="en">EN</a><a href="/pl/dead-fuse/" lang="pl" hreflang="pl">PL</a></nav></div></header>
-<div class="stickybar" data-sticky hidden><div class="wrap stickybar__in"><a class="stickybar__logo" href="#top"><img src="/assets/img/dead-fuse-logo-320.webp" width="320" height="110" alt="Dead Fuse" loading="lazy" decoding="async"></a><a class="btn btn--primary" href="#get"><span class="btn__label">Get the game</span></a></div></div>
-<div class="fuse" data-fuse hidden aria-hidden="false">
-  <div class="fuse__rope"><span class="fuse__burnt"></span></div>
-  <span class="fuse__embers"></span><span class="fuse__spark"></span>
-  <span class="fuse__bomb"><img src="/assets/img/bomb-standard.webp" width="128" height="128" alt=""></span>
-  <nav class="fuse__marks" aria-label="Sections"><a class="fuse__mark" href="#bombs" data-sec="bombs"><span class="fuse__name">Bombs</span></a><a class="fuse__mark" href="#battle-royale" data-sec="battle-royale"><span class="fuse__name">Battle Royale</span></a><a class="fuse__mark" href="#arenas" data-sec="arenas"><span class="fuse__name">Arenas</span></a><a class="fuse__mark" href="#build" data-sec="build"><span class="fuse__name">Upgrades</span></a><a class="fuse__mark" href="#media" data-sec="media"><span class="fuse__name">Media</span></a><a class="fuse__mark" href="#get" data-sec="get"><span class="fuse__name">Get the game</span></a></nav>
-</div>
-<main id="main">
-  <section class="df-hero" aria-labelledby="df-name">
-<picture class="df-hero__art">
-  <source type="image/avif" media="(max-width: 599px)" srcset="/assets/img/key-art-portrait-900.avif">
-  <source type="image/webp" media="(max-width: 599px)" srcset="/assets/img/key-art-portrait-900.webp">
-  <source type="image/avif" srcset="/assets/img/key-art-900.avif 900w, /assets/img/key-art-1600.avif 1600w, /assets/img/key-art-2400.avif 2400w" sizes="100vw">
-  <img src="/assets/img/key-art-1600.webp" srcset="/assets/img/key-art-900.webp 900w, /assets/img/key-art-1600.webp 1600w, /assets/img/key-art-2400.webp 2400w" sizes="100vw" width="1600" height="517" alt="Dead Fuse logo above the game's four bosses in a rainy military base yard at dusk." fetchpriority="high">
-</picture>
-<div class="round-stage" hidden data-round data-i18n="{&quot;win&quot;:&quot;Yard clear&quot;,&quot;own&quot;:&quot;Killed by your own bomb&quot;,&quot;overrun&quot;:&quot;Overrun&quot;,&quot;full&quot;:&quot;The full game has 50 fighters, five Arenas and four bosses.&quot;,&quot;again&quot;:&quot;Play again&quot;,&quot;time&quot;:&quot;Time&quot;,&quot;bombs&quot;:&quot;Bombs used&quot;,&quot;hp&quot;:&quot;Health&quot;,&quot;stock&quot;:&quot;Bombs&quot;,&quot;keys&quot;:&quot;WASD or arrows to move. Space places a bomb.&quot;,&quot;touch&quot;:&quot;Drag on the left to move. Tap the bomb to place it.&quot;,&quot;board&quot;:&quot;Round: your soldier, five zombies, crates and walls&quot;,&quot;place&quot;:&quot;Place a bomb&quot;,&quot;close&quot;:&quot;Close&quot;}"></div>
-    <div class="wrap df-hero__in">
-      <h1 id="df-name" class="df-hero__logo"><span class="vh">Dead Fuse: Bomb Battle Royale</span><img src="/assets/img/dead-fuse-logo-1024.webp" srcset="/assets/img/dead-fuse-logo-512.webp 512w, /assets/img/dead-fuse-logo-640.webp 640w, /assets/img/dead-fuse-logo-1024.webp 1024w" sizes="(min-width: 1024px) 520px, 300px" width="1024" height="354" alt="" class="vt-logo"></h1>
-      <p class="df-hero__lead t-body">Tactical bombs, zombies and bosses. Battle Royale with bots and 2-player Arena.</p>
-<div class="cta-row">
-  <a class="btn btn--primary" data-cta="get-hero" href="#get"><span class="btn__label">Get the game</span></a>
-  <a class="btn " data-store="gp" href="https://play.google.com/store/apps/details?id=com.loboo.fusedead&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral" rel="noopener"><span class="btn__label">Get it on Google Play</span></a>
-  <a class="btn " data-store="as" href="https://apps.apple.com/app/id6834590273" rel="noopener"><span class="btn__label">View on the App Store</span></a>
-</div>
-<div class="cta-row cta-row--second"><button class="btn" type="button" data-demo="round" hidden><svg class="icon" aria-hidden="true"><use href="#i-bomb"></use></svg><span class="btn__label">Play a round here</span></button><span class="tag tag--wait">Coming to Steam</span></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>Dead Fuse: bomb battle royale for Android and iOS</title>
+    <meta
+      name="description"
+      content="A top-down action game where the bomb is your weapon. Battle royale and Arena boss fights on Android and iOS."
+    />
+    <meta name="theme-color" content="#0a0e0c" />
+    <link rel="canonical" href="https://loboogames.com/dead-fuse/" />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://loboogames.com/dead-fuse/"
+    />
+    <link
+      rel="alternate"
+      hreflang="pl"
+      href="https://loboogames.com/pl/dead-fuse/"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://loboogames.com/dead-fuse/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Loboo Games" />
+    <meta property="og:title" content="Dead Fuse" />
+    <meta property="og:description" content="Fuse lit. Run." />
+    <meta property="og:url" content="https://loboogames.com/dead-fuse/" />
+    <meta
+      property="og:image"
+      content="https://loboogames.com/assets/dead-fuse/img/udostepnianie-en.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Fuse lit. Run." />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="pl_PL" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/assets/dead-fuse/img/favicon-32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/assets/dead-fuse/img/favicon-16.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="/assets/dead-fuse/img/apple-touch-icon-180.png"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      media="(width <= 700px)"
+      imagesrcset="/assets/dead-fuse/img/scena-tel-400.avif 400w, /assets/dead-fuse/img/scena-tel-640.avif 640w, /assets/dead-fuse/img/scena-tel-800.avif 800w, /assets/dead-fuse/img/scena-tel-1200.avif 1200w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      media="(width > 700px)"
+      imagesrcset="/assets/dead-fuse/img/scena-1024.avif 1024w, /assets/dead-fuse/img/scena-1440.avif 1440w, /assets/dead-fuse/img/scena-1800.avif 1800w, /assets/dead-fuse/img/scena-2000.avif 2000w, /assets/dead-fuse/img/scena-2880.avif 2880w"
+      imagesizes="(width >= 1500px) clamp(1760px, 100vw, 2000px), clamp(940px, 110vw, 1650px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      href="/assets/dead-fuse/fonty/bc800.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/assets/dead-fuse/site.css" />
+    <script src="/assets/dead-fuse/motion.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["VideoGame", "MobileApplication"],
+            "@id": "https://loboogames.com/dead-fuse/#game",
+            "name": "Dead Fuse",
+            "description": "A top-down action game where the bomb is your weapon. Battle royale and Arena boss fights on Android and iOS.",
+            "url": "https://loboogames.com/dead-fuse/",
+            "image": "https://loboogames.com/assets/dead-fuse/img/udostepnianie-en.jpg",
+            "inLanguage": "en",
+            "genre": "Action",
+            "applicationCategory": "GameApplication",
+            "gamePlatform": ["Android", "iOS"],
+            "operatingSystem": ["Android", "iOS"],
+            "installUrl": [
+              "https://play.google.com/store/apps/details?id=com.loboo.fusedead",
+              "https://apps.apple.com/app/id6834590273"
+            ],
+            "sameAs": [
+              "https://play.google.com/store/apps/details?id=com.loboo.fusedead",
+              "https://apps.apple.com/app/id6834590273"
+            ],
+            "publisher": {
+              "@id": "https://loboogames.com/#publisher"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://loboogames.com/#publisher",
+            "name": "Loboo Games",
+            "url": "https://loboogames.com/",
+            "sameAs": [
+              "https://www.youtube.com/@LobooGames",
+              "https://www.instagram.com/loboogamesstudio/",
+              "https://www.tiktok.com/@loboogamesstudio"
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="df">
+      <div class="st en" id="gora">
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="glowa">
+          <a class="znak" href="#gora" aria-label="Dead Fuse, top of the page">
+            <img
+              src="/assets/dead-fuse/img/ikona-64.webp"
+              srcset="
+                /assets/dead-fuse/img/ikona-64.webp   64w,
+                /assets/dead-fuse/img/ikona-128.webp 128w,
+                /assets/dead-fuse/img/ikona-224.webp 224w,
+                /assets/dead-fuse/img/ikona-448.webp 448w
+              "
+              sizes="52px"
+              width="64"
+              height="64"
+              alt=""
+            />
+          </a>
+          <nav aria-label="Menu">
+            <a href="#gra">The game</a>
+            <a href="#tryby">Battle Royale</a>
+            <a href="#arena">Arena</a>
+            <a href="#ladunki">Bombs</a>
+          </nav>
+          <a
+            class="jez"
+            href="/pl/dead-fuse/"
+            hreflang="pl"
+            lang="pl"
+            aria-label="PL · Wersja polska"
+          >
+            PL
+          </a>
+          <a class="g s m" href="#pobierz">
+            <span>Download</span>
+            <svg class="strz" viewBox="0 0 34 24" aria-hidden="true">
+              <path
+                d="M0 0H8L17 12L8 24H0L9 12ZM16 0H24L33 12L24 24H16L25 12Z"
+              />
+            </svg>
+          </a>
+        </header>
+        <main id="main" tabindex="-1">
+          <section class="hero">
+            <div class="kv">
+              <picture>
+                <source
+                  media="(width <= 700px)"
+                  type="image/avif"
+                  srcset="
+                    /assets/dead-fuse/img/scena-tel-400.avif   400w,
+                    /assets/dead-fuse/img/scena-tel-640.avif   640w,
+                    /assets/dead-fuse/img/scena-tel-800.avif   800w,
+                    /assets/dead-fuse/img/scena-tel-1200.avif 1200w
+                  "
+                  sizes="100vw"
+                  width="1200"
+                  height="1500"
+                />
+                <source
+                  media="(width <= 700px)"
+                  type="image/webp"
+                  srcset="
+                    /assets/dead-fuse/img/scena-tel-400.webp   400w,
+                    /assets/dead-fuse/img/scena-tel-640.webp   640w,
+                    /assets/dead-fuse/img/scena-tel-800.webp   800w,
+                    /assets/dead-fuse/img/scena-tel-1200.webp 1200w
+                  "
+                  sizes="100vw"
+                  width="1200"
+                  height="1500"
+                />
+                <source
+                  type="image/avif"
+                  srcset="
+                    /assets/dead-fuse/img/scena-1024.avif 1024w,
+                    /assets/dead-fuse/img/scena-1440.avif 1440w,
+                    /assets/dead-fuse/img/scena-1800.avif 1800w,
+                    /assets/dead-fuse/img/scena-2000.avif 2000w,
+                    /assets/dead-fuse/img/scena-2880.avif 2880w
+                  "
+                  sizes="(width >= 1500px) clamp(1760px, 100vw, 2000px), clamp(940px, 110vw, 1650px)"
+                  width="2880"
+                  height="1440"
+                />
+                <img
+                  src="/assets/dead-fuse/img/scena-1440.webp"
+                  srcset="
+                    /assets/dead-fuse/img/scena-1024.webp 1024w,
+                    /assets/dead-fuse/img/scena-1440.webp 1440w,
+                    /assets/dead-fuse/img/scena-1800.webp 1800w,
+                    /assets/dead-fuse/img/scena-2000.webp 2000w,
+                    /assets/dead-fuse/img/scena-2880.webp 2880w
+                  "
+                  sizes="(width >= 1500px) clamp(1760px, 100vw, 2000px), clamp(940px, 110vw, 1650px)"
+                  width="1440"
+                  height="720"
+                  alt="A bomb with yellow arrows lies in the mud by a rusty chain-link fence. Its fuse is burning."
+                  fetchpriority="high"
+                />
+              </picture>
+              <i data-motion aria-hidden="true"></i>
+            </div>
+            <div class="cien"></div>
+            <div class="tresc">
+              <div class="gora">
+                <img
+                  class="napis"
+                  src="/assets/dead-fuse/img/napis-660.webp"
+                  srcset="
+                    /assets/dead-fuse/img/napis-400.webp   400w,
+                    /assets/dead-fuse/img/napis-660.webp   660w,
+                    /assets/dead-fuse/img/napis-1320.webp 1320w
+                  "
+                  sizes="(width <= 700px) 92vw, clamp(312px, 43vw, 634px)"
+                  width="660"
+                  height="143"
+                  alt="Dead Fuse"
+                />
+                <div class="lont" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 2000 32"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  >
+                    <path d="M2 2V30" />
+                    <path d="M100 2V12" />
+                    <path d="M200 2V12" />
+                    <path d="M300 2V12" />
+                    <path d="M400 2V12" />
+                    <path d="M500 2V20" />
+                    <path d="M600 2V12" />
+                    <path d="M700 2V12" />
+                    <path d="M800 2V12" />
+                    <path d="M900 2V12" />
+                    <path d="M1000 2V30" />
+                    <path d="M1100 2V12" />
+                    <path d="M1200 2V12" />
+                    <path d="M1300 2V12" />
+                    <path d="M1400 2V12" />
+                    <path d="M1500 2V20" />
+                    <path d="M1600 2V12" />
+                    <path d="M1700 2V12" />
+                    <path d="M1800 2V12" />
+                    <path d="M1900 2V12" />
+                    <path d="M1998 2V30" />
+                    <path d="M0 2H2000" /></svg
+                  ><svg
+                    class="sp"
+                    viewBox="0 0 2000 32"
+                    preserveAspectRatio="none"
+                    aria-hidden="true"
+                  >
+                    <path d="M2 2V30" />
+                    <path d="M100 2V12" />
+                    <path d="M200 2V12" />
+                    <path d="M300 2V12" />
+                    <path d="M400 2V12" />
+                    <path d="M500 2V20" />
+                    <path d="M600 2V12" />
+                    <path d="M700 2V12" />
+                    <path d="M800 2V12" />
+                    <path d="M900 2V12" />
+                    <path d="M1000 2V30" />
+                    <path d="M1100 2V12" />
+                    <path d="M1200 2V12" />
+                    <path d="M1300 2V12" />
+                    <path d="M1400 2V12" />
+                    <path d="M1500 2V20" />
+                    <path d="M1600 2V12" />
+                    <path d="M1700 2V12" />
+                    <path d="M1800 2V12" />
+                    <path d="M1900 2V12" />
+                    <path d="M1998 2V30" />
+                    <path d="M0 2H2000" />
+                  </svg>
+                  <img
+                    src="/assets/dead-fuse/img/iskierka-96.webp"
+                    srcset="
+                      /assets/dead-fuse/img/iskierka-96.webp   96w,
+                      /assets/dead-fuse/img/iskierka-192.webp 192w
+                    "
+                    sizes="92px"
+                    width="96"
+                    height="96"
+                    alt=""
+                  />
+                </div>
+                <h1>
+                  Fuse lit.
+                  <b>Run.</b>
+                </h1>
+              </div>
+              <div class="dol">
+                <p>A top-down action game where the bomb is your weapon.</p>
+                <div class="cta">
+                  <a
+                    class="g"
+                    href="https://play.google.com/store/apps/details?id=com.loboo.fusedead"
+                  >
+                    <span>Google Play</span>
+                    <svg class="strz" viewBox="0 0 34 24" aria-hidden="true">
+                      <path
+                        d="M0 0H8L17 12L8 24H0L9 12ZM16 0H24L33 12L24 24H16L25 12Z"
+                      />
+                    </svg>
+                  </a>
+                  <a class="g s" href="https://apps.apple.com/app/id6834590273">
+                    <span>App Store</span>
+                    <svg class="strz" viewBox="0 0 34 24" aria-hidden="true">
+                      <path
+                        d="M0 0H8L17 12L8 24H0L9 12ZM16 0H24L33 12L24 24H16L25 12Z"
+                      />
+                    </svg>
+                  </a>
+                </div>
+                <p class="pc">PC version in the works</p>
+              </div>
+            </div>
+          </section>
+          <section class="dwie" id="gra">
+            <h2>
+              <span>Two seconds.</span>
+              <b>Plenty.</b>
+            </h2>
+            <div class="lont duzy" data-motion aria-hidden="true">
+              <svg
+                viewBox="0 0 2000 32"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <path d="M2 2V30" />
+                <path d="M100 2V12" />
+                <path d="M200 2V12" />
+                <path d="M300 2V12" />
+                <path d="M400 2V12" />
+                <path d="M500 2V20" />
+                <path d="M600 2V12" />
+                <path d="M700 2V12" />
+                <path d="M800 2V12" />
+                <path d="M900 2V12" />
+                <path d="M1000 2V30" />
+                <path d="M1100 2V12" />
+                <path d="M1200 2V12" />
+                <path d="M1300 2V12" />
+                <path d="M1400 2V12" />
+                <path d="M1500 2V20" />
+                <path d="M1600 2V12" />
+                <path d="M1700 2V12" />
+                <path d="M1800 2V12" />
+                <path d="M1900 2V12" />
+                <path d="M1998 2V30" />
+                <path d="M0 2H2000" /></svg
+              ><svg
+                class="sp"
+                viewBox="0 0 2000 32"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <path d="M2 2V30" />
+                <path d="M100 2V12" />
+                <path d="M200 2V12" />
+                <path d="M300 2V12" />
+                <path d="M400 2V12" />
+                <path d="M500 2V20" />
+                <path d="M600 2V12" />
+                <path d="M700 2V12" />
+                <path d="M800 2V12" />
+                <path d="M900 2V12" />
+                <path d="M1000 2V30" />
+                <path d="M1100 2V12" />
+                <path d="M1200 2V12" />
+                <path d="M1300 2V12" />
+                <path d="M1400 2V12" />
+                <path d="M1500 2V20" />
+                <path d="M1600 2V12" />
+                <path d="M1700 2V12" />
+                <path d="M1800 2V12" />
+                <path d="M1900 2V12" />
+                <path d="M1998 2V30" />
+                <path d="M0 2H2000" />
+              </svg>
+              <img
+                src="/assets/dead-fuse/img/iskierka-96.webp"
+                srcset="
+                  /assets/dead-fuse/img/iskierka-96.webp   96w,
+                  /assets/dead-fuse/img/iskierka-192.webp 192w
+                "
+                sizes="140px"
+                width="96"
+                height="96"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <ol class="chwile" role="list">
+              <li>
+                <span>0.0 s</span>
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/dead-fuse/img/l-a-360.avif 360w,
+                      /assets/dead-fuse/img/l-a-560.avif 560w,
+                      /assets/dead-fuse/img/l-a-960.avif 960w
+                    "
+                    sizes="(width <= 700px) calc(89vw - 26px), min(28vw, 410px)"
+                    width="960"
+                    height="960"
+                  />
+                  <img
+                    src="/assets/dead-fuse/img/l-a-560.webp"
+                    srcset="
+                      /assets/dead-fuse/img/l-a-360.webp 360w,
+                      /assets/dead-fuse/img/l-a-560.webp 560w,
+                      /assets/dead-fuse/img/l-a-960.webp 960w
+                    "
+                    sizes="(width <= 700px) calc(89vw - 26px), min(28vw, 410px)"
+                    width="560"
+                    height="560"
+                    alt="Game shot: a soldier stands next to a planted bomb"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+                <h3>Plant it</h3>
+                <p>Open a way through, or cut someone off.</p>
+              </li>
+              <li>
+                <span>1.0 s</span>
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/dead-fuse/img/l-b-360.avif 360w,
+                      /assets/dead-fuse/img/l-b-560.avif 560w,
+                      /assets/dead-fuse/img/l-b-960.avif 960w
+                    "
+                    sizes="(width <= 700px) calc(89vw - 26px), min(28vw, 410px)"
+                    width="960"
+                    height="960"
+                  />
+                  <img
+                    src="/assets/dead-fuse/img/l-b-560.webp"
+                    srcset="
+                      /assets/dead-fuse/img/l-b-360.webp 360w,
+                      /assets/dead-fuse/img/l-b-560.webp 560w,
+                      /assets/dead-fuse/img/l-b-960.webp 960w
+                    "
+                    sizes="(width <= 700px) calc(89vw - 26px), min(28vw, 410px)"
+                    width="560"
+                    height="560"
+                    alt="Game shot: the soldier takes cover behind a bench"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+                <h3>Take cover</h3>
+                <p>Your own bomb will hurt you too.</p>
+              </li>
+              <li class="w">
+                <span>2.0 s</span>
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcset="
+                      /assets/dead-fuse/img/l-c-360.avif 360w,
+                      /assets/dead-fuse/img/l-c-560.avif 560w,
+                      /assets/dead-fuse/img/l-c-960.avif 960w
+                    "
+                    sizes="(width <= 700px) calc(89vw - 26px), min(28vw, 410px)"
+                    width="960"
+                    height="960"
+                  />
+                  <img
+                    data-motion
+                    src="/assets/dead-fuse/img/l-c-560.webp"
+                    srcset="
+                      /assets/dead-fuse/img/l-c-360.webp 360w,
+                      /assets/dead-fuse/img/l-c-560.webp 560w,
+                      /assets/dead-fuse/img/l-c-960.webp 960w
+                    "
+                    sizes="(width <= 700px) calc(89vw - 26px), min(28vw, 410px)"
+                    width="560"
+                    height="560"
+                    alt="Game shot: fire spreads in a cross while the soldier is safe behind the bench"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+                <h3>Blast</h3>
+                <p>Fire spreads in a cross and burns every tile it hits.</p>
+              </li>
+            </ol>
+          </section>
+          <section class="br" id="tryby">
+            <div class="opis">
+              <h2><span>Battle Royale</span></h2>
+              <h3>Fifty drop in. One walks out.</h3>
+              <p>
+                Pick your landing spot, grab gear and stay ahead of the closing
+                zone. Play against bots right away, or online in beta.
+              </p>
+            </div>
+            <div class="mapa" data-motion>
+              <picture>
+                <source
+                  type="image/avif"
+                  srcset="
+                    /assets/dead-fuse/img/mapa-420.avif   420w,
+                    /assets/dead-fuse/img/mapa-840.avif   840w,
+                    /assets/dead-fuse/img/mapa-1200.avif 1200w,
+                    /assets/dead-fuse/img/mapa-1600.avif 1600w
+                  "
+                  sizes="(width <= 700px) 100vw, min(55vw, 840px)"
+                  width="1600"
+                  height="1600"
+                />
+                <img
+                  src="/assets/dead-fuse/img/mapa-840.webp"
+                  srcset="
+                    /assets/dead-fuse/img/mapa-420.webp   420w,
+                    /assets/dead-fuse/img/mapa-840.webp   840w,
+                    /assets/dead-fuse/img/mapa-1200.webp 1200w,
+                    /assets/dead-fuse/img/mapa-1600.webp 1600w
+                  "
+                  sizes="(width <= 700px) 100vw, min(55vw, 840px)"
+                  width="840"
+                  height="840"
+                  alt="The Battle Royale map from above: towns, a river, marshes and a forest"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <span class="punkt lotnisko">Airfield</span>
+              <span class="punkt baza">Military Base</span>
+              <span class="punkt bagna">Echo Marsh</span>
+              <span class="punkt cmentarz">Cemetery</span>
+              <span class="punkt ruiny l">Castle Ruins</span>
+              <span class="punkt kopalnia l">Deepshore Mine</span>
+              <i class="strefa" aria-hidden="true"></i>
+            </div>
+          </section>
+          <section class="arena" id="arena">
+            <div class="opis">
+              <h2><span>Arena</span></h2>
+              <div>
+                <h3>First the waves. Then the boss.</h3>
+                <p>
+                  Five arenas, four bosses. In the last arena, all four come at
+                  once. Go in alone or with a friend online.
+                </p>
+              </div>
+            </div>
+            <div class="bossy">
+              <picture>
+                <source
+                  media="(width <= 700px)"
+                  type="image/avif"
+                  srcset="
+                    /assets/dead-fuse/img/boss-tel-400.avif   400w,
+                    /assets/dead-fuse/img/boss-tel-720.avif   720w,
+                    /assets/dead-fuse/img/boss-tel-1080.avif 1080w
+                  "
+                  sizes="100vw"
+                  width="1080"
+                  height="1188"
+                />
+                <source
+                  media="(width <= 700px)"
+                  type="image/webp"
+                  srcset="
+                    /assets/dead-fuse/img/boss-tel-400.webp   400w,
+                    /assets/dead-fuse/img/boss-tel-720.webp   720w,
+                    /assets/dead-fuse/img/boss-tel-1080.webp 1080w
+                  "
+                  sizes="100vw"
+                  width="1080"
+                  height="1188"
+                />
+                <source
+                  type="image/avif"
+                  srcset="
+                    /assets/dead-fuse/img/boss-840.avif   840w,
+                    /assets/dead-fuse/img/boss-1440.avif 1440w,
+                    /assets/dead-fuse/img/boss-1560.avif 1560w,
+                    /assets/dead-fuse/img/boss-1800.avif 1800w,
+                    /assets/dead-fuse/img/boss-2400.avif 2400w
+                  "
+                  sizes="min(100vw, 1560px)"
+                  width="2400"
+                  height="1200"
+                />
+                <img
+                  src="/assets/dead-fuse/img/boss-1440.webp"
+                  srcset="
+                    /assets/dead-fuse/img/boss-840.webp   840w,
+                    /assets/dead-fuse/img/boss-1440.webp 1440w,
+                    /assets/dead-fuse/img/boss-1560.webp 1560w,
+                    /assets/dead-fuse/img/boss-1800.webp 1800w,
+                    /assets/dead-fuse/img/boss-2400.webp 2400w
+                  "
+                  sizes="min(100vw, 1560px)"
+                  width="1440"
+                  height="720"
+                  alt="The four bosses of the game stand in the dark over a bomb with a burning fuse"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <span class="matka">Plague Mother</span>
+              <span class="kolos">Rust Colossus</span>
+              <span class="tytan">Ash Titan</span>
+              <span class="matriarcha">Locust Matriarch</span>
+            </div>
+          </section>
+          <section class="lad" id="ladunki">
+            <div class="plyta">
+              <picture class="plyta-tlo">
+                <source
+                  media="(width <= 700px)"
+                  type="image/avif"
+                  srcset="/assets/dead-fuse/img/blacha-tel-840.avif 840w"
+                  sizes="840px"
+                  width="840"
+                  height="1240"
+                />
+                <source
+                  media="(width <= 700px)"
+                  type="image/webp"
+                  srcset="/assets/dead-fuse/img/blacha-tel-840.webp 840w"
+                  sizes="840px"
+                  width="840"
+                  height="1240"
+                />
+                <source
+                  type="image/avif"
+                  srcset="
+                    /assets/dead-fuse/img/blacha-840.avif   840w,
+                    /assets/dead-fuse/img/blacha-1440.avif 1440w,
+                    /assets/dead-fuse/img/blacha-2000.avif 2000w
+                  "
+                  sizes="(width <= 1100px) 1100px, 1560px"
+                  width="2000"
+                  height="1240"
+                />
+                <img
+                  src="/assets/dead-fuse/img/blacha-1440.webp"
+                  srcset="
+                    /assets/dead-fuse/img/blacha-840.webp   840w,
+                    /assets/dead-fuse/img/blacha-1440.webp 1440w,
+                    /assets/dead-fuse/img/blacha-2000.webp 2000w
+                  "
+                  sizes="(width <= 1100px) 1100px, 1560px"
+                  width="1440"
+                  height="893"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <h2><span>Pick your bomb</span></h2>
+              <ul role="list">
+                <li>
+                  <img
+                    src="/assets/dead-fuse/img/b-standard-224.webp"
+                    srcset="
+                      /assets/dead-fuse/img/b-standard-112.webp 112w,
+                      /assets/dead-fuse/img/b-standard-224.webp 224w
+                    "
+                    sizes="clamp(75px, 8vw, 125px)"
+                    width="224"
+                    height="250"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <h3>Standard</h3>
+                  <p>Blasts in a cross and burns every tile it hits.</p>
+                  <div class="czas">
+                    <i aria-hidden="true"></i>
+                    <img
+                      src="/assets/dead-fuse/img/iskierka-96.webp"
+                      srcset="
+                        /assets/dead-fuse/img/iskierka-96.webp   96w,
+                        /assets/dead-fuse/img/iskierka-192.webp 192w
+                      "
+                      sizes="140px"
+                      width="96"
+                      height="96"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span>2.0 s</span>
+                  </div>
+                </li>
+                <li>
+                  <img
+                    src="/assets/dead-fuse/img/b-mroz-209.webp"
+                    srcset="
+                      /assets/dead-fuse/img/b-mroz-112.webp 112w,
+                      /assets/dead-fuse/img/b-mroz-209.webp 209w
+                    "
+                    sizes="clamp(75px, 8vw, 125px)"
+                    width="209"
+                    height="294"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <h3>Frost</h3>
+                  <p>Slows enemies and puts out fire.</p>
+                  <div class="czas">
+                    <i aria-hidden="true"></i>
+                    <img
+                      src="/assets/dead-fuse/img/iskierka-96.webp"
+                      srcset="
+                        /assets/dead-fuse/img/iskierka-96.webp   96w,
+                        /assets/dead-fuse/img/iskierka-192.webp 192w
+                      "
+                      sizes="140px"
+                      width="96"
+                      height="96"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span>2.0 s</span>
+                  </div>
+                </li>
+                <li>
+                  <img
+                    src="/assets/dead-fuse/img/b-napalm-196.webp"
+                    srcset="
+                      /assets/dead-fuse/img/b-napalm-112.webp 112w,
+                      /assets/dead-fuse/img/b-napalm-196.webp 196w
+                    "
+                    sizes="clamp(75px, 8vw, 125px)"
+                    width="196"
+                    height="254"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <h3>Napalm</h3>
+                  <p>Leaves burning tiles behind.</p>
+                  <div class="czas">
+                    <i aria-hidden="true"></i>
+                    <img
+                      src="/assets/dead-fuse/img/iskierka-96.webp"
+                      srcset="
+                        /assets/dead-fuse/img/iskierka-96.webp   96w,
+                        /assets/dead-fuse/img/iskierka-192.webp 192w
+                      "
+                      sizes="140px"
+                      width="96"
+                      height="96"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span>2.0 s</span>
+                  </div>
+                </li>
+                <li>
+                  <img
+                    src="/assets/dead-fuse/img/b-tesla-176.webp"
+                    srcset="
+                      /assets/dead-fuse/img/b-tesla-112.webp 112w,
+                      /assets/dead-fuse/img/b-tesla-176.webp 176w
+                    "
+                    sizes="clamp(75px, 8vw, 125px)"
+                    width="176"
+                    height="270"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <h3>Tesla</h3>
+                  <p>Shocks enemies from long range.</p>
+                  <div class="czas czas-krotki">
+                    <i aria-hidden="true"></i>
+                    <img
+                      src="/assets/dead-fuse/img/iskierka-96.webp"
+                      srcset="
+                        /assets/dead-fuse/img/iskierka-96.webp   96w,
+                        /assets/dead-fuse/img/iskierka-192.webp 192w
+                      "
+                      sizes="140px"
+                      width="96"
+                      height="96"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span>1.6 s</span>
+                  </div>
+                </li>
+                <li>
+                  <img
+                    src="/assets/dead-fuse/img/b-mega-320.webp"
+                    srcset="
+                      /assets/dead-fuse/img/b-mega-160.webp 160w,
+                      /assets/dead-fuse/img/b-mega-320.webp 320w
+                    "
+                    sizes="clamp(75px, 8vw, 125px)"
+                    width="320"
+                    height="243"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <h3>Mega bomb</h3>
+                  <p>A stronger blast with a longer reach.</p>
+                  <div class="czas czas-dlugi">
+                    <i aria-hidden="true"></i>
+                    <img
+                      src="/assets/dead-fuse/img/iskierka-96.webp"
+                      srcset="
+                        /assets/dead-fuse/img/iskierka-96.webp   96w,
+                        /assets/dead-fuse/img/iskierka-192.webp 192w
+                      "
+                      sizes="140px"
+                      width="96"
+                      height="96"
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    <span>2.8 s</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+          <div class="pas" aria-hidden="true">
+            <picture>
+              <source
+                media="(width <= 700px)"
+                type="image/webp"
+                srcset="
+                  /assets/dead-fuse/img/pas-1600.webp 1600w,
+                  /assets/dead-fuse/img/pas-2772.webp 2772w
+                "
+                sizes="1120px"
+                width="2772"
+                height="104"
+              />
+              <img
+                src="/assets/dead-fuse/img/pas-2772.webp"
+                srcset="
+                  /assets/dead-fuse/img/pas-1600.webp 1600w,
+                  /assets/dead-fuse/img/pas-2772.webp 2772w
+                "
+                sizes="1706px"
+                width="2772"
+                height="104"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <picture>
+              <source
+                media="(width <= 700px)"
+                type="image/webp"
+                srcset="
+                  /assets/dead-fuse/img/pas-1600.webp 1600w,
+                  /assets/dead-fuse/img/pas-2772.webp 2772w
+                "
+                sizes="1120px"
+                width="2772"
+                height="104"
+              />
+              <img
+                src="/assets/dead-fuse/img/pas-2772.webp"
+                srcset="
+                  /assets/dead-fuse/img/pas-1600.webp 1600w,
+                  /assets/dead-fuse/img/pas-2772.webp 2772w
+                "
+                sizes="1706px"
+                width="2772"
+                height="104"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <picture>
+              <source
+                media="(width <= 700px)"
+                type="image/webp"
+                srcset="
+                  /assets/dead-fuse/img/pas-1600.webp 1600w,
+                  /assets/dead-fuse/img/pas-2772.webp 2772w
+                "
+                sizes="1120px"
+                width="2772"
+                height="104"
+              />
+              <img
+                src="/assets/dead-fuse/img/pas-2772.webp"
+                srcset="
+                  /assets/dead-fuse/img/pas-1600.webp 1600w,
+                  /assets/dead-fuse/img/pas-2772.webp 2772w
+                "
+                sizes="1706px"
+                width="2772"
+                height="104"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </div>
+          <section class="ucz">
+            <h2>
+              <span>You can’t</span>
+              <b>buy an edge</b>
+            </h2>
+            <p>
+              In Battle Royale, it comes down to how you play. One purchase
+              removes ads and the daily match limit. It adds no stats and no
+              gear.
+            </p>
+          </section>
+          <section class="fin" id="pobierz">
+            <picture class="fin-tlo">
+              <source
+                media="(width <= 700px)"
+                type="image/avif"
+                srcset="
+                  /assets/dead-fuse/img/siatka-tel-400.avif   400w,
+                  /assets/dead-fuse/img/siatka-tel-720.avif   720w,
+                  /assets/dead-fuse/img/siatka-tel-1000.avif 1000w
+                "
+                sizes="(width <= 350px) 450px, max(100vw, 390px)"
+                width="1000"
+                height="1250"
+              />
+              <source
+                media="(width <= 700px)"
+                type="image/webp"
+                srcset="
+                  /assets/dead-fuse/img/siatka-tel-400.webp   400w,
+                  /assets/dead-fuse/img/siatka-tel-720.webp   720w,
+                  /assets/dead-fuse/img/siatka-tel-1000.webp 1000w
+                "
+                sizes="(width <= 350px) 450px, max(100vw, 390px)"
+                width="1000"
+                height="1250"
+              />
+              <source
+                type="image/avif"
+                srcset="
+                  /assets/dead-fuse/img/siatka-840.avif   840w,
+                  /assets/dead-fuse/img/siatka-1440.avif 1440w,
+                  /assets/dead-fuse/img/siatka-2000.avif 2000w,
+                  /assets/dead-fuse/img/siatka-2400.avif 2400w
+                "
+                sizes="min(100vw, 2000px)"
+                width="2400"
+                height="1250"
+              />
+              <img
+                src="/assets/dead-fuse/img/siatka-1440.webp"
+                srcset="
+                  /assets/dead-fuse/img/siatka-840.webp   840w,
+                  /assets/dead-fuse/img/siatka-1440.webp 1440w,
+                  /assets/dead-fuse/img/siatka-2000.webp 2000w,
+                  /assets/dead-fuse/img/siatka-2400.webp 2400w
+                "
+                sizes="min(100vw, 2000px)"
+                width="1440"
+                height="750"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <div>
+              <img
+                class="ik"
+                src="/assets/dead-fuse/img/ikona-224.webp"
+                srcset="
+                  /assets/dead-fuse/img/ikona-64.webp   64w,
+                  /assets/dead-fuse/img/ikona-128.webp 128w,
+                  /assets/dead-fuse/img/ikona-224.webp 224w,
+                  /assets/dead-fuse/img/ikona-448.webp 448w
+                "
+                sizes="clamp(128px, 15vw, 218px)"
+                width="224"
+                height="224"
+                alt="Dead Fuse icon"
+                loading="lazy"
+                decoding="async"
+              />
+              <h2><span>The fuse is already lit</span></h2>
+              <div class="cta">
+                <a
+                  class="g"
+                  href="https://play.google.com/store/apps/details?id=com.loboo.fusedead"
+                >
+                  <span>Google Play</span>
+                  <svg class="strz" viewBox="0 0 34 24" aria-hidden="true">
+                    <path
+                      d="M0 0H8L17 12L8 24H0L9 12ZM16 0H24L33 12L24 24H16L25 12Z"
+                    />
+                  </svg>
+                </a>
+                <a class="g s" href="https://apps.apple.com/app/id6834590273">
+                  <span>App Store</span>
+                  <svg class="strz" viewBox="0 0 34 24" aria-hidden="true">
+                    <path
+                      d="M0 0H8L17 12L8 24H0L9 12ZM16 0H24L33 12L24 24H16L25 12Z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </section>
+        </main>
+        <footer class="stopka">
+          <a class="podpis" href="/">
+            <img
+              src="/assets/dead-fuse/img/podpis.svg"
+              width="1195"
+              height="216"
+              alt="Invented by Loboo Games"
+              lang="en"
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+          <a href="/privacy-policy.html">Privacy policy</a>
+          <a href="/account-deletion.html">Account deletion</a>
+          <a href="https://www.youtube.com/@LobooGames">YouTube</a>
+          <a href="https://www.instagram.com/loboogamesstudio/">Instagram</a>
+          <a href="https://www.tiktok.com/@loboogamesstudio">TikTok</a>
+        </footer>
+      </div>
     </div>
-  </section>
-
-  <section class="section df-sec df-bombs" id="bombs" aria-labelledby="bombs-title">
-    <div class="wrap df-grid">
-      <div class="df-text">
-        <h2 id="bombs-title" class="t-title">Every blast reshapes the battlefield</h2>
-        <p class="t-body">Dead Fuse is a top-down tactical action game where your main weapon is the bomb. Plant charges, blast through obstacles, cut off your rivals' escape routes and get clear of your own fire before the fuse runs out.</p>
-<dl class="fx"><div><dt>Standard</dt><dd>A cross-shaped blast ignites affected tiles.</dd></div><div><dt>Frost</dt><dd>A freezing blast slows enemies and puts out fires.</dd></div><div><dt>Napalm</dt><dd>Spreads napalm and leaves burning tiles.</dd></div><div><dt>Mega bomb</dt><dd>A powerful blast with extended range.</dd></div><div><dt>Tesla bomb</dt><dd>A short fuse and a wide-reaching electric pulse.</dd></div></dl>
-      </div>
-      <div class="df-demo">
-<div class="slots" role="radiogroup" aria-label="Bomb type"><button class="slots__item" type="button" role="radio" aria-checked="true" data-bomb="standard" data-name="Standard" data-fx="A cross-shaped blast ignites affected tiles." disabled><span class="slot slot--on"><img src="/assets/img/bomb-standard.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Standard</span></button><button class="slots__item" type="button" role="radio" aria-checked="false" data-bomb="frost" data-name="Frost" data-fx="A freezing blast slows enemies and puts out fires." disabled><span class="slot"><img src="/assets/img/bomb-frost.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Frost</span></button><button class="slots__item" type="button" role="radio" aria-checked="false" data-bomb="napalm" data-name="Napalm" data-fx="Spreads napalm and leaves burning tiles." disabled><span class="slot"><img src="/assets/img/bomb-napalm.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Napalm</span></button><button class="slots__item" type="button" role="radio" aria-checked="false" data-bomb="mega" data-name="Mega bomb" data-fx="A powerful blast with extended range." disabled><span class="slot"><img src="/assets/img/bomb-mega.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Mega bomb</span></button><button class="slots__item" type="button" role="radio" aria-checked="false" data-bomb="tesla" data-name="Tesla bomb" data-fx="A short fuse and a wide-reaching electric pulse." disabled><span class="slot"><img src="/assets/img/bomb-tesla.webp" width="128" height="128" alt="" loading="lazy" decoding="async"></span><span class="slots__name t-label">Tesla bomb</span></button></div>
-<p class="slots__fx t-caption" aria-live="polite"><strong>Standard</strong> A cross-shaped blast ignites affected tiles.</p>
-        <div class="media demo-frame demo-frame--yard" data-module="lab" data-label="Bomb yard, 11 by 7 cells. Arrow keys move, Enter or Space places the selected bomb." data-demo-slot="lab"><img src="/assets/img/yard-static.webp" width="1100" height="700" alt="The bomb yard: crates, walls, three zombies and three barrels" loading="lazy" decoding="async"></div>
-<div class="yard-foot"><ul class="barrels"><li><img src="/assets/img/barrel-red.webp" width="64" height="80" alt="" class="legend__barrel" loading="lazy" decoding="async"><span>fire</span></li><li><img src="/assets/img/barrel-green.webp" width="64" height="80" alt="" class="legend__barrel" loading="lazy" decoding="async"><span>poison cloud</span></li><li><img src="/assets/img/barrel-blue.webp" width="64" height="80" alt="" class="legend__barrel" loading="lazy" decoding="async"><span>nothing</span></li></ul><button class="btn" type="button" data-yard-reset hidden><svg class="icon" aria-hidden="true"><use href="#i-reset"></use></svg><span class="btn__label">Reset yard</span></button></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section df-sec df-br" id="battle-royale" aria-labelledby="br-title">
-    <div class="wrap df-grid">
-      <div class="df-text">
-        <h2 id="br-title" class="t-title">50 fighters on one map</h2>
-        <p class="t-body">Choose your drop point and land on a large map of forests, marshes, an airfield, a military base, a castle and underground passages. With around 150,000 destructible obstacles on the map, every blast changes the way forward.</p>
-        <p class="t-caption">Opponents in this mode are bots.</p>
-        <p><span class="tag tag--quiet">Online Battle Royale with other players is in BETA.</span></p>
-      </div>
-      <div class="df-demo" data-demo-slot="br">
-<figure class="br-map" data-module="br" data-i18n="{&quot;drop&quot;:&quot;Drop&quot;,&quot;again&quot;:&quot;Drop again&quot;,&quot;place&quot;:&quot;Place&quot;,&quot;win&quot;:&quot;Last one alive&quot;,&quot;alive&quot;:&quot;Alive&quot;}">
-  <div class="plate br-plate">
-    <div class="br-map__frame"><div class="media br-map__img"><img src="/assets/img/br-map-720.webp" sizes="(min-width: 1024px) 480px, 80vw" width="720" height="720" alt="Battle Royale map with eight drop points around its edge" loading="lazy" decoding="async"></div><div class="br-map__drops" role="radiogroup" aria-label="Drop point"><span class="drop drop--n1"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="1: North · west half" data-drop="0" disabled>1</button></span><span class="drop drop--n2"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="2: North · east half" data-drop="1" disabled>2</button></span><span class="drop drop--e1"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="3: East · north half" data-drop="2" disabled>3</button></span><span class="drop drop--e2"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="4: East · south half" data-drop="3" disabled>4</button></span><span class="drop drop--s1"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="5: South · east half" data-drop="4" disabled>5</button></span><span class="drop drop--s2"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="6: South · west half" data-drop="5" disabled>6</button></span><span class="drop drop--w1"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="7: West · south half" data-drop="6" disabled>7</button></span><span class="drop drop--w2"><button class="drop__btn t-num" type="button" role="radio" aria-checked="false" aria-label="8: West · north half" data-drop="7" disabled>8</button></span></div></div>
-  <div class="br-ctl">
-    <button class="btn" type="button" data-br-go disabled><span class="btn__label">Drop</span></button>
-    <p class="br-count"><span class="t-num" data-br-count>50 / 50</span> <span class="t-label">Alive</span></p>
-    <label class="br-time"><span class="vh">Match time</span><input type="range" min="0" max="400" value="0" step="1" data-br-time disabled aria-label="Match time"></label>
-  </div>
-  </div>
-  <figcaption class="t-caption">Simplified model of a match</figcaption>
-</figure>
-      </div>
-    </div>
-
-  </section>
-
-  <section class="section df-sec df-arenas" id="arenas" aria-labelledby="arenas-title">
-    <div class="wrap">
-      <div class="df-text df-text--wide">
-        <h2 id="arenas-title" class="t-title">A boss at the end of every Arena</h2>
-        <p class="t-body">Marsh, Airfield, Forest, Cemetery and Military base are separate campaigns of 12 to 15 waves of zombies and mutants. Waiting at the end are the Plague Mother, Rust Colossus, Locust Matriarch and Ash Titan.</p>
-      </div>
-<ul class="arenas"><li class="arena">
-  <div class="media arena__img"><img src="/assets/img/arena-marsh.webp" sizes="(min-width: 1024px) 230px, 180px" width="464" height="696" alt="" loading="lazy" decoding="async"></div>
-  <h3 class="arena__name t-sub">Marsh</h3>
-  <p class="arena__boss t-caption">Boss: Plague Mother</p>
-  <p class="arena__waves t-label"><span class="t-num">12</span> waves</p>
-</li><li class="arena">
-  <div class="media arena__img"><img src="/assets/img/arena-airfield.webp" sizes="(min-width: 1024px) 230px, 180px" width="462" height="693" alt="" loading="lazy" decoding="async"></div>
-  <h3 class="arena__name t-sub">Airfield</h3>
-  <p class="arena__boss t-caption">Boss: Rust Colossus</p>
-  <p class="arena__waves t-label"><span class="t-num">12</span> waves</p>
-</li><li class="arena">
-  <div class="media arena__img"><img src="/assets/img/arena-forest.webp" sizes="(min-width: 1024px) 230px, 180px" width="476" height="714" alt="" loading="lazy" decoding="async"></div>
-  <h3 class="arena__name t-sub">Forest</h3>
-  <p class="arena__boss t-caption">Boss: Locust Matriarch</p>
-  <p class="arena__waves t-label"><span class="t-num">12</span> waves</p>
-</li><li class="arena">
-  <div class="media arena__img"><img src="/assets/img/arena-cemetery.webp" sizes="(min-width: 1024px) 230px, 180px" width="474" height="711" alt="" loading="lazy" decoding="async"></div>
-  <h3 class="arena__name t-sub">Cemetery</h3>
-  <p class="arena__boss t-caption">Boss: Ash Titan</p>
-  <p class="arena__waves t-label"><span class="t-num">12</span> waves</p>
-</li><li class="arena">
-  <div class="media arena__img"><img src="/assets/img/arena-military.webp" sizes="(min-width: 1024px) 230px, 180px" width="484" height="726" alt="" loading="lazy" decoding="async"></div>
-  <h3 class="arena__name t-sub">Military base</h3>
-  <p class="arena__boss t-caption">Finale: all four bosses</p>
-  <p class="arena__waves t-label"><span class="t-num">15</span> waves</p>
-</li></ul>
-      <div class="df-grid df-grid--flip">
-<figure class="df-demo boss-stage" data-module="bosses" data-bosses="[{&quot;id&quot;:&quot;mother&quot;,&quot;atlas&quot;:&quot;boss-mother&quot;,&quot;foot&quot;:2,&quot;windup&quot;:0.85,&quot;area&quot;:{&quot;kind&quot;:&quot;front&quot;,&quot;w&quot;:3,&quot;d&quot;:2,&quot;shift&quot;:0},&quot;name&quot;:&quot;Plague Mother&quot;},{&quot;id&quot;:&quot;colossus&quot;,&quot;atlas&quot;:&quot;boss-colossus&quot;,&quot;foot&quot;:3,&quot;windup&quot;:0.55,&quot;area&quot;:{&quot;kind&quot;:&quot;ring&quot;,&quot;r&quot;:2},&quot;name&quot;:&quot;Rust Colossus&quot;},{&quot;id&quot;:&quot;matriarch&quot;,&quot;atlas&quot;:&quot;boss-matriarch&quot;,&quot;foot&quot;:3,&quot;windup&quot;:0.55,&quot;area&quot;:{&quot;kind&quot;:&quot;front&quot;,&quot;w&quot;:3,&quot;d&quot;:2,&quot;shift&quot;:0},&quot;name&quot;:&quot;Locust Matriarch&quot;},{&quot;id&quot;:&quot;titan&quot;,&quot;atlas&quot;:&quot;boss-titan&quot;,&quot;foot&quot;:3,&quot;windup&quot;:1.15,&quot;area&quot;:{&quot;kind&quot;:&quot;front&quot;,&quot;w&quot;:4,&quot;d&quot;:2,&quot;shift&quot;:0},&quot;name&quot;:&quot;Ash Titan&quot;}]">
-  <div class="boss-tabs" role="tablist" aria-label="Bosses"><button class="boss-tab t-label" type="button" role="tab" id="boss-tab-mother" aria-controls="boss-panel" aria-selected="true" tabindex="0" data-boss="mother" disabled>Plague Mother</button><button class="boss-tab t-label" type="button" role="tab" id="boss-tab-colossus" aria-controls="boss-panel" aria-selected="false" tabindex="-1" data-boss="colossus" disabled>Rust Colossus</button><button class="boss-tab t-label" type="button" role="tab" id="boss-tab-matriarch" aria-controls="boss-panel" aria-selected="false" tabindex="-1" data-boss="matriarch" disabled>Locust Matriarch</button><button class="boss-tab t-label" type="button" role="tab" id="boss-tab-titan" aria-controls="boss-panel" aria-selected="false" tabindex="-1" data-boss="titan" disabled>Ash Titan</button></div>
-  <div class="media demo-frame boss-frame" id="boss-panel" role="tabpanel" aria-labelledby="boss-tab-mother"><img src="/assets/img/shots/en-01-play-1280.webp" srcset="/assets/img/shots/en-01-play-640.webp 640w, /assets/img/shots/en-01-play-1280.webp 1280w" sizes="(min-width: 1024px) 60vw, 100vw" width="1280" height="580" alt="A boss at the end of every Arena" loading="lazy" decoding="async"></div>
-  <div class="boss-foot"><button class="btn" type="button" data-boss-attack disabled><span class="btn__label">Show an attack</span></button>
-  <p class="t-caption legend"><span class="legend__cell" aria-hidden="true"></span>Red cells mark the hit area</p></div>
-</figure>
-        <div class="df-text df-duo">
-          <h3 class="t-sub">Arena for two with a friend</h3>
-          <p class="t-body">Invite a friend and fight through the Arenas together. A downed partner returns after the wave, and your shared results go on a separate pairs leaderboard.</p>
-          <div class="media demo-frame"><img src="/assets/img/shots/en-07-play-1280.webp" srcset="/assets/img/shots/en-07-play-640.webp 640w, /assets/img/shots/en-07-play-1280.webp 1280w" sizes="(min-width: 1024px) 60vw, 100vw" width="1280" height="580" alt="Arena for two with a friend" loading="lazy" decoding="async"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section df-sec df-build" id="build" aria-labelledby="build-title" data-module="planner">
-    <div class="wrap df-grid">
-      <div class="df-text">
-        <h2 id="build-title" class="t-title">Upgrade cards with every level</h2>
-        <p class="t-body">Level up to choose upgrade cards, then combine them with gear and active skills.</p>
-      </div>
-      <div class="df-demo" data-demo-slot="cards"><div class="media demo-frame" data-cards><img src="/assets/img/shots/en-04-play-1280.webp" srcset="/assets/img/shots/en-04-play-640.webp 640w, /assets/img/shots/en-04-play-1280.webp 1280w" sizes="(min-width: 1024px) 60vw, 100vw" width="1280" height="580" alt="Upgrade cards with every level" loading="lazy" decoding="async"></div></div>
-    </div>
-    <div class="wrap df-trees">
-      <h3 class="t-sub">Upgrade trees</h3>
-      <div class="planner-slot" data-lang="en" data-i18n="{&quot;perks.passive&quot;:&quot;Passive&quot;,&quot;perks.active&quot;:&quot;Active&quot;,&quot;perks.cooldown&quot;:&quot;Cooldown: {0} s&quot;,&quot;perks.or&quot;:&quot;Or&quot;,&quot;perks.rank&quot;:&quot;Rank: {0} / {1}&quot;,&quot;cards.title&quot;:&quot;Choose an upgrade&quot;,&quot;cards.points&quot;:&quot;{0} pts&quot;,&quot;reactions&quot;:&quot;Reactions&quot;,&quot;reaction.on&quot;:&quot;Active&quot;,&quot;reaction.off&quot;:&quot;Inactive&quot;,&quot;reaction.progress&quot;:&quot;{0}: {1} / {2} pt&quot;,&quot;plan.copy&quot;:&quot;Copy link&quot;,&quot;plan.copied&quot;:&quot;Link copied&quot;,&quot;plan.reset&quot;:&quot;Reset&quot;,&quot;plan.hint&quot;:&quot;Click adds a rank, right-click or a long press removes it.&quot;,&quot;plan.need.points&quot;:&quot;No points left&quot;,&quot;plan.need.max&quot;:&quot;Maximum rank&quot;,&quot;plan.need.level&quot;:&quot;Requires level 5&quot;,&quot;plan.need.gate&quot;:&quot;Spend {0} points in this tree&quot;,&quot;plan.need.parent&quot;:&quot;Unlock one connected node above&quot;,&quot;plan.need.excl&quot;:&quot;Excludes: {0}&quot;,&quot;plan.need.remove&quot;:&quot;Other ranks depend on it&quot;,&quot;plan.tier&quot;:&quot;Tier {0}&quot;,&quot;ui.close&quot;:&quot;Close&quot;,&quot;df.sec.trees&quot;:&quot;Upgrade trees&quot;}"><div class="media demo-frame" data-demo-slot="planner"><img src="/assets/img/shots/en-05-play-1280.webp" srcset="/assets/img/shots/en-05-play-640.webp 640w, /assets/img/shots/en-05-play-1280.webp 1280w" sizes="(min-width: 1024px) 60vw, 100vw" width="1280" height="580" alt="Six upgrade trees" loading="lazy" decoding="async"></div></div>
-    </div>
-  </section>
-
-  <section class="section df-sec df-media" id="media" aria-labelledby="media-title">
-    <div class="wrap df-media__head"><h2 id="media-title" class="t-title">Screenshots and video</h2><div class="strip-nav" hidden><button class="btn strip-nav__btn" type="button" data-strip="-1" aria-label="Previous screenshot"><svg class="icon icon--flip" aria-hidden="true"><use href="#i-chevron"></use></svg></button><button class="btn strip-nav__btn" type="button" data-strip="1" aria-label="Next screenshot"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button></div></div>
-<ul class="strip" aria-label="Screenshots and video"><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/en-01-1280.webp" data-shot="/assets/img/shots/en-01-1280.webp"><img src="/assets/img/shots/en-01-640.webp" srcset="/assets/img/shots/en-01-640.webp 640w, /assets/img/shots/en-01-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="A boss at the end of every Arena" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/en-02-1280.webp" data-shot="/assets/img/shots/en-02-1280.webp"><img src="/assets/img/shots/en-02-640.webp" srcset="/assets/img/shots/en-02-640.webp 640w, /assets/img/shots/en-02-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Every blast reshapes the battlefield" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/en-03-1280.webp" data-shot="/assets/img/shots/en-03-1280.webp"><img src="/assets/img/shots/en-03-640.webp" srcset="/assets/img/shots/en-03-640.webp 640w, /assets/img/shots/en-03-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="50 fighters on one map" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/en-04-1280.webp" data-shot="/assets/img/shots/en-04-1280.webp"><img src="/assets/img/shots/en-04-640.webp" srcset="/assets/img/shots/en-04-640.webp 640w, /assets/img/shots/en-04-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Upgrade cards with every level" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/en-05-1280.webp" data-shot="/assets/img/shots/en-05-1280.webp"><img src="/assets/img/shots/en-05-640.webp" srcset="/assets/img/shots/en-05-640.webp 640w, /assets/img/shots/en-05-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Six upgrade trees" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/en-06-1280.webp" data-shot="/assets/img/shots/en-06-1280.webp"><img src="/assets/img/shots/en-06-640.webp" srcset="/assets/img/shots/en-06-640.webp 640w, /assets/img/shots/en-06-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Gear and four bomb types" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/en-07-1280.webp" data-shot="/assets/img/shots/en-07-1280.webp"><img src="/assets/img/shots/en-07-640.webp" srcset="/assets/img/shots/en-07-640.webp 640w, /assets/img/shots/en-07-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Arena for two with a friend" loading="lazy" decoding="async"></a></li><li class="strip__item"><a class="media strip__link" href="/assets/img/shots/en-08-1280.webp" data-shot="/assets/img/shots/en-08-1280.webp"><img src="/assets/img/shots/en-08-640.webp" srcset="/assets/img/shots/en-08-640.webp 640w, /assets/img/shots/en-08-1280.webp 1280w" sizes="(min-width: 1024px) 560px, 82vw" width="640" height="360" alt="Battle Royale, Arenas and online" loading="lazy" decoding="async"></a></li></ul>
-    <div class="wrap"></div>
-<dialog class="shot-dialog" aria-label="Screenshot"><div class="shot-dialog__frame media"><img src="/assets/img/shots/en-01-1280.webp" alt="" width="1280" height="720" loading="lazy" decoding="async"></div><p class="shot-dialog__cap t-caption"></p><div class="shot-dialog__bar"><button class="btn" type="button" data-move="-1" aria-label="Previous screenshot"><svg class="icon icon--flip" aria-hidden="true"><use href="#i-chevron"></use></svg></button><button class="btn" type="button" data-move="1" aria-label="Next screenshot"><svg class="icon" aria-hidden="true"><use href="#i-chevron"></use></svg></button><button class="btn" type="button" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div></dialog>
-  </section>
-
-  <section class="section df-sec df-get" id="get" aria-label="Get the game">
-    <div class="wrap">
-      <div class="df-get__head"><span class="get-blast" aria-hidden="true"></span><h2 id="get-title" class="t-title">Dead Fuse: Bomb Battle Royale</h2>
-      <p class="df-get__promise t-sub">No pay-to-win in Battle Royale. Plan your exit.</p></div>
-<ul class="stores"><li class="plate store"><h3 class="t-sub">Google Play</h3><p class="t-caption">Android</p><a class="btn " data-store="gp" href="https://play.google.com/store/apps/details?id=com.loboo.fusedead&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral" rel="noopener"><span class="btn__label">Get it on Google Play</span></a><figure class="qr"><img src="/assets/img/qr-googlePlay.svg" width="196" height="196" alt="QR: Google Play" loading="lazy" decoding="async"><figcaption class="t-caption">Scan with your phone</figcaption></figure></li><li class="plate store"><h3 class="t-sub">App Store</h3><p class="t-caption">iPhone, iPad</p><a class="btn " data-store="as" href="https://apps.apple.com/app/id6834590273" rel="noopener"><span class="btn__label">View on the App Store</span></a><figure class="qr"><img src="/assets/img/qr-appStore.svg" width="132" height="132" alt="QR: App Store" loading="lazy" decoding="async"><figcaption class="t-caption">Scan with your phone</figcaption></figure></li><li class="plate store store--wait"><h3 class="t-sub">Steam</h3><p class="t-caption">Windows</p><span class="btn btn--off btn--wait" role="link" aria-disabled="true"><span class="btn__label">Coming to Steam</span><span class="btn__why">Waiting for the store page</span></span></li></ul>
-      <div class="df-get__notes">
-        <p class="t-body">You get 3 matches a day at no cost, shared between Battle Royale with bots and solo Arenas. After that, you can watch an optional ad for another match. Without internet, you can play up to 3 extra matches a day. A one-time purchase of the full version removes the limit and ads, but does not add stats or items. Ads, purchases and restoring a purchase require an internet connection.</p>
-        <p class="t-caption">Game languages: English, Polish, German, French, Spanish, Portuguese (Brazil), Italian, Russian, Japanese and Korean.</p>
-      </div>
-    </div>
-  </section>
-</main>
-<footer class="foot"><div class="wrap">
-  <div class="foot__grid">
-    <div class="foot__about"><span class="dogtag">Jakub Dziadek</span><p>Loboo Games is Jakub Dziadek, a solo developer from Poland.</p></div>
-    <ul class="foot__links" aria-label="Contact and channels"><li><a href="mailto:loboogamesstudio@gmail.com">loboogamesstudio@gmail.com</a></li><li><a href="https://www.youtube.com/@LobooGames" rel="noopener">YouTube</a></li><li><a href="https://www.instagram.com/loboogamesstudio/" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@loboogamesstudio" rel="noopener">TikTok</a></li></ul>
-  </div>
-  <div class="foot__meta"><a href="/privacy-policy.html">Privacy policy</a><a href="/account-deletion.html">Delete account data</a><p class="lang"><a href="/dead-fuse/" aria-current="page" lang="en" hreflang="en">EN</a><a href="/pl/dead-fuse/" lang="pl" hreflang="pl">PL</a></p><span class="foot__copy">© 2026 Loboo Games</span></div>
-</div></footer>
-
-</body>
+  </body>
 </html>
