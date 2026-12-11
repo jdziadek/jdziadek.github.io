@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self'; script-src 'self'; base-uri 'self'; form-action 'none'"
+    />
+    <title>You Owe Me One: gra kooperacyjna dla 1–4 osób</title>
+    <meta
+      name="description"
+      content="Kooperacyjna przygoda 3D dla 1–4 osób, w której pożyczacie sobie zdolności. Gra powstaje w Loboo Games."
+    />
+    <meta name="theme-color" content="#90b1ca" />
+    <link rel="canonical" href="https://loboogames.com/pl/you-owe-me-one/" />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://loboogames.com/you-owe-me-one/"
+    />
+    <link
+      rel="alternate"
+      hreflang="pl"
+      href="https://loboogames.com/pl/you-owe-me-one/"
+    />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://loboogames.com/you-owe-me-one/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Loboo Games" />
+    <meta property="og:title" content="You Owe Me One" />
+    <meta
+      property="og:description"
+      content="Kooperacyjna przygoda 3D dla 1–4 osób, w której pożyczacie sobie zdolności. Gra powstaje w Loboo Games."
+    />
+    <meta
+      property="og:url"
+      content="https://loboogames.com/pl/you-owe-me-one/"
+    />
+    <meta
+      property="og:image"
+      content="https://loboogames.com/assets/you-owe-me-one/img/udostepnianie-pl.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      href="/assets/you-owe-me-one/img/favicon.ico"
+      sizes="48x48"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="/assets/you-owe-me-one/img/ikona-192.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="/assets/you-owe-me-one/img/apple-touch-icon.png"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "You Owe Me One",
+        "url": "https://loboogames.com/pl/you-owe-me-one/",
+        "description": "Kooperacyjna przygoda 3D dla 1–4 osób, w której pożyczacie sobie zdolności. Gra powstaje w Loboo Games.",
+        "image": "https://loboogames.com/assets/you-owe-me-one/img/udostepnianie-pl.jpg",
+        "genre": "Co-op adventure",
+        "gamePlatform": "PC",
+        "playMode": ["CoOp", "SinglePlayer"],
+        "numberOfPlayers": {
+          "@type": "QuantitativeValue",
+          "minValue": 1,
+          "maxValue": 4
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Loboo Games",
+          "url": "https://loboogames.com/"
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/assets/you-owe-me-one/site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Przejdź do treści</a>
+    <div class="yo">
+      <header class="pasek">
+        <a class="loboo" href="/pl/"
+          ><img
+            src="/assets/you-owe-me-one/img/loboo.svg"
+            alt="Wymyślone przez Loboo Games"
+            width="240"
+            height="43"
+        /></a>
+        <nav aria-label="Język">
+          <a href="/you-owe-me-one/" lang="en" hreflang="en">EN</a
+          ><a
+            href="/pl/you-owe-me-one/"
+            lang="pl"
+            hreflang="pl"
+            aria-current="page"
+            >PL</a
+          >
+        </nav>
+      </header>
+      <main id="main" tabindex="-1">
+        <section class="hero">
+          <div class="wyspa">
+            <picture
+              ><source
+                media="(max-width:700px)"
+                srcset="/assets/you-owe-me-one/img/hero-m-1000.webp" />
+              <img
+                src="/assets/you-owe-me-one/img/hero-1920.webp"
+                srcset="
+                  /assets/you-owe-me-one/img/hero-1920.webp 1920w,
+                  /assets/you-owe-me-one/img/hero-3840.webp 3840w
+                "
+                sizes="max(100vw,178vh)"
+                alt=""
+                fetchpriority="high"
+            /></picture>
+          </div>
+          <h1 class="logo">
+            <picture
+              ><source
+                media="(max-width:700px)"
+                srcset="/assets/you-owe-me-one/img/logo-wieza.webp" />
+              <img
+                src="/assets/you-owe-me-one/img/logo-dol-1100.webp"
+                srcset="
+                  /assets/you-owe-me-one/img/logo-dol-1100.webp 1100w,
+                  /assets/you-owe-me-one/img/logo-dol-2000.webp 2000w
+                "
+                sizes="min(1316px,93vh)"
+                alt="You Owe Me One" /></picture
+            ><img
+              class="g"
+              src="/assets/you-owe-me-one/img/logo-gora-1100.webp"
+              srcset="
+                /assets/you-owe-me-one/img/logo-gora-1100.webp 1100w,
+                /assets/you-owe-me-one/img/logo-gora-2000.webp 2000w
+              "
+              sizes="min(1316px,93vh)"
+              alt=""
+            />
+          </h1>
+          <div class="gzyms">
+            <img
+              class=""
+              src="/assets/you-owe-me-one/img/X-K-gora-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/X-K-gora-1320.webp 1320w,
+                /assets/you-owe-me-one/img/X-K-gora-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt=""
+              decoding="async"
+            />
+          </div>
+          <div class="polka K">
+            <div>
+              <p class="haslo">Masz jedną cechę. <span>Resztę pożycz.</span></p>
+              <p>
+                Kooperacyjna przygoda 3D dla
+                <span class="player-range">1–4</span> osób. Gra jest w produkcji.
+              </p>
+            </div>
+            <a class="guzik" href="https://www.youtube.com/@LobooGames"
+              ><svg viewBox="0 0 16 18" aria-hidden="true">
+                <path
+                  d="M1.6.3 15 7.9a1.3 1.3 0 0 1 0 2.2L1.6 17.7A1.1 1.1 0 0 1 0 16.7V1.3A1.1 1.1 0 0 1 1.6.3z"
+                /></svg
+              >Obserwuj na YouTube</a
+            >
+          </div>
+        </section>
+        <p class="borrow">
+          Każdy nosi jedną cechę naraz. Możesz wyjąć ją z przedmiotu, włożyć w
+          inny albo przekazać znajomemu. Na Wyspie Zniczy możecie też od razu
+          się zamienić.
+        </p>
+        <section class="pietro H">
+          <h2>
+            <img
+              class="p"
+              src="/assets/you-owe-me-one/img/H-pl-pol-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/H-pl-pol-1320.webp 1320w,
+                /assets/you-owe-me-one/img/H-pl-pol-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            /><img
+              class="l"
+              src="/assets/you-owe-me-one/img/H-pl-lit-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/H-pl-lit-1320.webp 1320w,
+                /assets/you-owe-me-one/img/H-pl-lit-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt="Ciężar"
+              loading="lazy"
+              decoding="async"
+            />
+          </h2>
+        </section>
+        <div class="polka H">
+          <p>
+            Dociskasz płyty, chodzisz po dnie rzeki i trzymasz się mocno na
+            wietrze. Skaczesz o połowę niżej.
+          </p>
+        </div>
+        <section class="pietro L">
+          <h2>
+            <img
+              class="p"
+              src="/assets/you-owe-me-one/img/L-pl-pol-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/L-pl-pol-1320.webp 1320w,
+                /assets/you-owe-me-one/img/L-pl-pol-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            /><img
+              class="l"
+              src="/assets/you-owe-me-one/img/L-pl-lit-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/L-pl-lit-1320.webp 1320w,
+                /assets/you-owe-me-one/img/L-pl-lit-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt="Lekkość"
+              loading="lazy"
+              decoding="async"
+            />
+          </h2>
+        </section>
+        <div class="polka L">
+          <p>Skaczesz dwa razy wyżej, chodzisz po wodzie i lecisz z wiatrem.</p>
+        </div>
+        <section class="pietro B">
+          <img
+            class="ch pr"
+            src="/assets/you-owe-me-one/img/chmura2.webp"
+            alt=""
+            loading="lazy"
+          />
+          <h2>
+            <img
+              class="p"
+              src="/assets/you-owe-me-one/img/B-pl-pol-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/B-pl-pol-1320.webp 1320w,
+                /assets/you-owe-me-one/img/B-pl-pol-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            /><img
+              class="l"
+              src="/assets/you-owe-me-one/img/B-pl-lit-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/B-pl-lit-1320.webp 1320w,
+                /assets/you-owe-me-one/img/B-pl-lit-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt="Sprężystość"
+              loading="lazy"
+              decoding="async"
+            />
+          </h2>
+        </section>
+        <div class="polka B">
+          <p>
+            Kucasz, a znajomy wybija się z twoich pleców na cztery metry w górę.
+          </p>
+        </div>
+        <section class="pietro A">
+          <img
+            class="ch le"
+            src="/assets/you-owe-me-one/img/chmura3.webp"
+            alt=""
+            loading="lazy"
+          />
+          <h2>
+            <img
+              class="p"
+              src="/assets/you-owe-me-one/img/A-pl-pol-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/A-pl-pol-1320.webp 1320w,
+                /assets/you-owe-me-one/img/A-pl-pol-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            /><img
+              class="l"
+              src="/assets/you-owe-me-one/img/A-pl-lit-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/A-pl-lit-1320.webp 1320w,
+                /assets/you-owe-me-one/img/A-pl-lit-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt="Lepkość"
+              loading="lazy"
+              decoding="async"
+            />
+          </h2>
+        </section>
+        <div class="polka A">
+          <p>
+            Wchodzisz po suchych ścianach, sklejasz rzeczy i łapiesz znajomych w
+            locie.
+          </p>
+        </div>
+        <section class="pietro G">
+          <div class="tlo"></div>
+          <div class="spod">
+            <img
+              class=""
+              src="/assets/you-owe-me-one/img/X-A-dol-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/X-A-dol-1320.webp 1320w,
+                /assets/you-owe-me-one/img/X-A-dol-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <img
+            class="kon k"
+            src="/assets/you-owe-me-one/img/EL-640.webp"
+            alt=""
+            loading="lazy"
+          /><img
+            class="kon p"
+            src="/assets/you-owe-me-one/img/EP-640.webp"
+            alt=""
+            loading="lazy"
+          />
+          <h2 class="sl">
+            <img
+              class="p"
+              src="/assets/you-owe-me-one/img/G-pl-pol-1800.webp"
+              srcset="/assets/you-owe-me-one/img/G-pl-pol-1800.webp 1800w"
+              sizes="90vw"
+              alt=""
+              loading="lazy"
+            /><img
+              class="l"
+              src="/assets/you-owe-me-one/img/G-pl-lit-1800.webp"
+              srcset="
+                /assets/you-owe-me-one/img/G-pl-lit-1800.webp 1800w,
+                /assets/you-owe-me-one/img/G-pl-lit-3480.webp 3480w
+              "
+              sizes="90vw"
+              alt="Guma"
+              loading="lazy"
+            />
+          </h2>
+        </section>
+        <div class="polka G">
+          <p>
+            Sięgasz na sześć metrów, przyciągasz rzeczy albo wystrzeliwujesz się
+            jak z procy.
+          </p>
+        </div>
+        <div class="spod g"></div>
+        <div class="kadr">
+          <img
+            class="ch le"
+            src="/assets/you-owe-me-one/img/chmura2.webp"
+            alt=""
+            loading="lazy"
+          /><img
+            class="ch pr"
+            src="/assets/you-owe-me-one/img/chmura1.webp"
+            alt=""
+            loading="lazy"
+          /><picture
+            ><source
+              media="(max-width:700px)"
+              srcset="/assets/you-owe-me-one/img/szafa-m-1000.webp" />
+            <img
+              src="/assets/you-owe-me-one/img/szafa-1440.webp"
+              srcset="
+                /assets/you-owe-me-one/img/szafa-1440.webp 1440w,
+                /assets/you-owe-me-one/img/szafa-2880.webp 2880w
+              "
+              sizes="min(1360px,91vw)"
+              alt="Ola niesie szafę, na której stoi Zosia, a Kuba się przygląda"
+              loading="lazy"
+          /></picture>
+        </div>
+        <div class="gzyms">
+          <img
+            class=""
+            src="/assets/you-owe-me-one/img/X-S-gora-1320.webp"
+            srcset="
+              /assets/you-owe-me-one/img/X-S-gora-1320.webp 1320w,
+              /assets/you-owe-me-one/img/X-S-gora-2640.webp 2640w
+            "
+            sizes="min(1680px,112vw)"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="polka S">
+          <p>Jedna wyspa i 27 zniczy. Przy każdym jest robota dla dwojga.</p>
+        </div>
+        <div class="spod">
+          <img
+            class=""
+            src="/assets/you-owe-me-one/img/X-S-dol-1320.webp"
+            srcset="
+              /assets/you-owe-me-one/img/X-S-dol-1320.webp 1320w,
+              /assets/you-owe-me-one/img/X-S-dol-2640.webp 2640w
+            "
+            sizes="min(1680px,112vw)"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="kadr dwa">
+          <picture
+            ><img
+              src="/assets/you-owe-me-one/img/hus-a-720.webp"
+              srcset="
+                /assets/you-owe-me-one/img/hus-a-720.webp   720w,
+                /assets/you-owe-me-one/img/hus-a-1440.webp 1440w
+              "
+              sizes="min(680px,46vw)"
+              alt="Podzielony ekran: Kuba wylatuje z huśtawki nad wieżą"
+              loading="lazy" /></picture
+          ><picture
+            ><img
+              src="/assets/you-owe-me-one/img/hus-b-720.webp"
+              srcset="
+                /assets/you-owe-me-one/img/hus-b-720.webp   720w,
+                /assets/you-owe-me-one/img/hus-b-1440.webp 1440w
+              "
+              sizes="min(680px,46vw)"
+              alt="Podzielony ekran: Ola leży na drugim końcu huśtawki"
+              loading="lazy"
+          /></picture>
+        </div>
+        <div class="gzyms">
+          <img
+            class=""
+            src="/assets/you-owe-me-one/img/X-K-gora-1320.webp"
+            srcset="
+              /assets/you-owe-me-one/img/X-K-gora-1320.webp 1320w,
+              /assets/you-owe-me-one/img/X-K-gora-2640.webp 2640w
+            "
+            sizes="min(1680px,112vw)"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="polka K dolna">
+          <p>
+            Graj w trybie opowieści solo albo z maksymalnie trzema znajomymi na
+            jednym ekranie. Planujemy też tryb online.
+            <span>Nikt nie ginie i nic was nie goni.</span>
+          </p>
+          <a class="guzik" href="https://www.youtube.com/@LobooGames"
+            ><svg viewBox="0 0 16 18" aria-hidden="true">
+              <path
+                d="M1.6.3 15 7.9a1.3 1.3 0 0 1 0 2.2L1.6 17.7A1.1 1.1 0 0 1 0 16.7V1.3A1.1 1.1 0 0 1 1.6.3z"
+              /></svg
+            >Obserwuj na YouTube</a
+          >
+        </div>
+        <section class="dol">
+          <div class="lad">
+            <picture
+              ><source
+                media="(max-width:700px)"
+                srcset="/assets/you-owe-me-one/img/final-m-1000.webp" />
+              <img
+                src="/assets/you-owe-me-one/img/final-1920.webp"
+                srcset="
+                  /assets/you-owe-me-one/img/final-1920.webp 1920w,
+                  /assets/you-owe-me-one/img/final-3840.webp 3840w
+                "
+                sizes="100vw"
+                alt=""
+                loading="lazy"
+            /></picture>
+          </div>
+          <div class="niosa">
+            <img
+              class=""
+              src="/assets/you-owe-me-one/img/K-1320.webp"
+              srcset="
+                /assets/you-owe-me-one/img/K-1320.webp 1320w,
+                /assets/you-owe-me-one/img/K-2640.webp 2640w
+              "
+              sizes="min(1680px,112vw)"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+            <p class="dymek">No, to jesteśmy kwita.</p>
+          </div>
+        </section>
+      </main>
+      <footer class="stopka">
+        <a href="/pl/">Strona studia</a
+        ><a href="/privacy-policy.html">Polityka prywatności</a
+        ><span>© 2026 Loboo Games</span>
+      </footer>
+    </div>
+    <script src="/assets/you-owe-me-one/motion.js" defer></script>
+  </body>
+</html>
